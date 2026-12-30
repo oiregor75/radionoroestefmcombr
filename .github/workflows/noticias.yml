@@ -1,0 +1,40 @@
+name: Atualizar notícias
+
+on:
+  schedule:
+    - cron: "17 * * * *" # a cada hora
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/noticias.yml"]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: noticias
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/build.mjs
+      - name: Publicar se houve mudança
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Sem novidades"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza notícias"
+          git pull --rebase -X theirs origin main
+          git push
+          # Commits feitos com o token do Actions não disparam o Pages: pedimos a publicação.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"

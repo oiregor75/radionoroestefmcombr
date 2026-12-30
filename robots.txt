@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /scripts/
+
+Sitemap: https://radionoroestefm.com.br/sitemap.xml

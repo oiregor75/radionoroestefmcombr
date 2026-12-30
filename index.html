@@ -1,111 +1,245 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172d46">
-  <meta name="description" content="Rádios Noroeste do Brasil e suas notícias. Aqui estão reunidas manchetes e links de veículos de comunicação regionais. Leia as notícias nas fontes originais.">
-  <title>Conexões do Noroeste | Notícias e informação</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rádio Noroeste: notícias e emissoras do Noroeste do Brasil</title>
+<meta name="description" content="Procurando rádio noroeste? Portal independente com notícias do Noroeste de RS, SP, PR, MG, RJ, CE e DF e a lista das emissoras Rádio Noroeste por cidade.">
+<link rel="canonical" href="https://radionoroestefm.com.br/">
+<meta name="theme-color" content="#172d46">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Rádios Noroeste do Brasil">
+<meta property="og:title" content="Rádio Noroeste: notícias e emissoras do Noroeste do Brasil">
+<meta property="og:description" content="Procurando rádio noroeste? Portal independente com notícias do Noroeste de RS, SP, PR, MG, RJ, CE e DF e a lista das emissoras Rádio Noroeste por cidade.">
+<meta property="og:url" content="https://radionoroestefm.com.br/">
+<meta property="og:image" content="https://radionoroestefm.com.br/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Rádios Noroeste do Brasil","url":"https://radionoroestefm.com.br/","inLanguage":"pt-BR"}]</script>
+<script src="/app.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#" aria-label="Rádios Noroeste do Brasil - página inicial">
-        <span class="brand-mark" aria-hidden="true">RNB</span>
-        <span><strong>Rádios Noroeste do Brasil</strong><small>INFORMAÇÃO • ATUALIDADE • REGIONALIDADE</small></span>
-      </a>
-      <nav class="main-nav" aria-label="Navegação principal">
-        <a href="#noticias">Notícias</a>
-        <a href="#fontes">Fontes</a>
-        <a href="#sobre">Sobre</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <section class="intro">
-      <div>
-        <p class="eyebrow">INFORMAÇÃO EM UM SÓ LUGAR</p>
-        <h1>As notícias de cada<br><span>Noroeste do Brasil.</span></h1>
-        <p class="intro-copy">Acompanhe manchetes de jornais, rádios e portais. Para ler cada notícia, você será direcionado à publicação original.</p>
-      </div>
-      <div class="intro-side">
-        <div class="live-dot"></div>
-        <span>CONSULTA AO ACESSAR</span>
-        <small id="last-updated">Aguardando consulta</small>
-      </div>
-    </section>
-
-    <section class="ad-slot ad-top" aria-label="Espaço publicitário">
-      <span>ESPAÇO PUBLICITÁRIO</span>
-      <small>Seu anúncio poderá aparecer aqui</small>
-    </section>
-
-    <section class="toolbar" id="noticias">
-      <div>
-        <p class="eyebrow">ACOMPANHE</p>
-        <h2>Últimas notícias</h2>
-      </div>
-      <div class="toolbar-actions">
-        <label class="sr-only" for="source-filter">Filtrar por fonte</label>
-        <select id="source-filter">
-          <option value="all">Todas as fontes</option>
-        </select>
-        <button id="refresh-button" class="refresh-button" type="button">↻ Atualizar</button>
-      </div>
-    </section>
-
-    <div class="notice" id="status-message" role="status" aria-live="polite">
-      As fontes estão listadas abaixo. A exibição automática de manchetes será ativada após a configuração dos feeds.
-    </div>
-
-    <section class="news-grid" id="news-list" aria-live="polite">
-      <!-- Os cartões de notícias são inseridos aqui pelo app.js -->
-    </section>
-
-    <section class="ad-slot ad-middle" aria-label="Espaço publicitário">
-      <span>ESPAÇO PUBLICITÁRIO</span>
-      <small>Área reservada para parceiros e anunciantes</small>
-    </section>
-
-    <section class="sources-section" id="fontes">
-      <div class="section-heading">
-        <div><p class="eyebrow">VEÍCULOS ACOMPANHADOS</p><h2> nossas fontes</h2></div>
-        <span class="source-count" id="source-count">7 fontes</span>
-      </div>
-      <div class="source-grid" id="source-list"></div>
-    </section>
-
-    <section class="about-section" id="sobre">
-      <p class="eyebrow">NOSSA PROPOSTA</p>
-      <h2>Informação conectada.<br><span>Origem respeitada.</span></h2>
-      <p>Rádios Noroeste do Brasil é um portal independente de agregação e indicação de notícias. As publicações são produzidas pelos respectivos veículos e autores. Ao selecionar uma manchete, o leitor acessa o conteúdo no site de origem.</p>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer-main">
-      <div class="footer-brand">
-        <strong>Rádios Noroeste do Brasil </strong>
-        <p>Um ponto de encontro para acompanhar notícias e informações.</p>
-      </div>
-      <div class="footer-links">
-        <a href="termos.html">Termos de uso</a>
-        <a href="privacidade.html">Privacidade</a>
-        <a href="cookies.html">Cookies</a>
-        <a href="mailto:perito@rogeriodossantosferreira.com.br">Contato</a>
-      </div>
-    </div>
-    <div class="wrap footer-bottom">
-      <span>© <span id="current-year"></span>Rádios Noroeste do Brasil. Todos os direitos reservados.</span>
-      <span class="visit-counter">Visitas: <span id="visit-count">—</span></span>
-    </div>
-    <div class="wrap footer-contact">Contato: <a href="mailto:perito@rogeriodossantosferreira.com.br">perito@rogeriodossantosferreira.com.br</a></div>
-  </footer>
-
-  <script src="sources.js"></script>
-  <script src="app.js"></script>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header class="site-header"><div class="wrap header-inner">
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">RNB</span><span><strong>Rádios Noroeste do Brasil</strong><small>NOTÍCIAS DE CADA NOROESTE</small></span></a>
+<nav class="main-nav" aria-label="Navegação principal"><a href="/">Notícias</a><a href="/radios/">Rádios</a><a href="/#sobre">Sobre</a><a class="cta" href="/anuncie/">Anuncie</a></nav>
+</div></header>
+<main class="wrap" id="conteudo">
+<section class="intro"><div><p class="eyebrow">INFORMAÇÃO REGIONAL EM UM SÓ LUGAR</p><h1>Rádio Noroeste: notícias de cada <span>Noroeste do Brasil</span></h1><p class="intro-copy">Portal independente com manchetes de jornais, rádios e portais regionais. Procura uma emissora? <a href="/radios/">Veja as rádios Noroeste por cidade</a>.</p><p class="updated"><span class="live-dot"></span>Atualizado em <time datetime="2026-12-30T16:06:14.485Z">30/12/2026, 13:06</time> (horário de Brasília)</p></div></section>
+<nav class="regions" aria-label="Regiões"><a href="/" aria-current="page">Todas</a><a href="/noroeste-gaucho/">Noroeste Gaúcho</a><a href="/noroeste-paulista/">Noroeste Paulista</a><a href="/noroeste-do-parana/">Noroeste do Paraná</a><a href="/noroeste-de-minas/">Noroeste de Minas</a><a href="/noroeste-fluminense/">Noroeste Fluminense</a><a href="/noroeste-cearense/">Noroeste Cearense</a><a href="/distrito-federal/">Brasília e Noroeste DF</a><a href="/brasil/">Brasil</a></nav>
+<aside class="parceiro" data-posicao="topo" data-regiao="" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Sua marca aqui</strong><span>Anuncie para o público do Noroeste. Conheça os formatos.</span></a></aside>
+<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar manchetes por palavra ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>
+<section><div class="section-heading"><h2>Últimas notícias</h2></div><div class="news-grid"><article class="news-card" data-busca="droga é apreendida em santa rosa pela bm jornal noroeste">
+<div class="news-meta"><span class="news-source">Jornal Noroeste · RS</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://jornalnoroeste.com.br/noticia/policia/droga-e-apreendida-em-santa-rosa-pela-bm" target="_blank" rel="noopener">Droga é apreendida em Santa Rosa pela BM</a></h3>
+<p>Na ação, segundo essa força de segurança, após a abordagem de uma motocicleta, foram localizadas e apreendidas cinco porções de maconha( 35g), duas balança de…</p><span class="news-link">Leia em Jornal Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="calor intenso exige cuidados redobrados contra insolação, desidratação e intoxicação alimentar região noroeste">
+<div class="news-meta"><span class="news-source">Região Noroeste · SP</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://regiaonoroeste.com/calor-intenso-exige-cuidados-redobrados-contra-insolacao-desidratacao-e-intoxicacao-alimentar/" target="_blank" rel="noopener">Calor intenso exige cuidados redobrados contra insolação, desidratação e intoxicação alimentar</a></h3>
+<p>A exposição direta e prolongada ao sol em dias de temperaturas elevadas pode causar desde problemas imediatos — como queimaduras, exaustão térmica…</p><span class="news-link">Leia em Região Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="temporal provoca estragos, destelhamentos e queda de árvores em santa rosa rádio progresso de ijuí">
+<div class="news-meta"><span class="news-source">Rádio Progresso de Ijuí · RS</span><time datetime="2026-12-30T15:17:00.000Z">30/12/2026, 12:17</time></div>
+<h3><a href="https://radioprogresso.com.br/temporal-provoca-estragos-destelhamentos-e-queda-de-arvores-em-santa-rosa/" target="_blank" rel="noopener">Temporal provoca estragos, destelhamentos e queda de árvores em Santa Rosa</a></h3>
+<p>Um forte temporal atingiu Santa Rosa na noite de terça-feira (29), provocando estragos em diferentes regiões do município. Entre os principais danos…</p><span class="news-link">Leia em Rádio Progresso de Ijuí ↗</span>
+</article>
+<article class="news-card" data-busca="calor extremo: saúde publica orientações para proteger idosos agência brasil">
+<div class="news-meta"><span class="news-source">Agência Brasil · BR</span><time datetime="2026-12-30T15:14:00.000Z">30/12/2026, 12:14</time></div>
+<h3><a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo" target="_blank" rel="noopener">Calor extremo: Saúde publica orientações para proteger idosos</a></h3>
+<p>O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e…</p><span class="news-link">Leia em Agência Brasil ↗</span>
+</article>
+<article class="news-card" data-busca="ceará lidera a queda de mortes violentas no país, mas ainda precisa avançar no interior sobral em revista">
+<div class="news-meta"><span class="news-source">Sobral em Revista · CE</span><time datetime="2026-12-30T15:00:28.000Z">30/12/2026, 12:00</time></div>
+<h3><a href="https://sobralemrevista.com.br/2026/12/30/ceara-lidera-a-queda-de-mortes-violentas-no-pais-mas-ainda-precisa-avancar-no-interior/" target="_blank" rel="noopener">Ceará lidera a queda de mortes violentas no país, mas ainda precisa avançar no interior</a></h3>
+<p>Segurança pública costuma virar notícia quando dá errado. É natural, porque o medo e a insegurança falam mais alto. A gente cobra quando os números sobem, mas…</p><span class="news-link">Leia em Sobral em Revista ↗</span>
+</article>
+<article class="news-card" data-busca="indígena morre no lago de itaipu após suposto ataque de sucuri durante passeio de canoa umuarama news">
+<div class="news-meta"><span class="news-source">Umuarama News · PR</span><time datetime="2026-12-30T14:36:08.000Z">30/12/2026, 11:36</time></div>
+<h3><a href="https://portalumuaramanews.com.br/2026/12/30/indigena-morre-no-lago-de-itaipu-apos-suposto-ataque-de-sucuri-durante-passeio-de-canoa/" target="_blank" rel="noopener">Indígena morre no Lago de Itaipu após suposto ataque de sucuri durante passeio de canoa</a></h3>
+<p>A dor da perda tomou conta da comunidade indígena da Aldeia Ocoy, em Missal, no Oeste do Paraná, após uma ocorrência nas águas do Lago de Itaipu transformar as…</p><span class="news-link">Leia em Umuarama News ↗</span>
+</article>
+<article class="news-card" data-busca="fatos que marcaram a mobilidade urbana no brasil em 2026 diário do noroeste">
+<div class="news-meta"><span class="news-source">Diário do Noroeste · PR</span><time datetime="2026-12-30T14:15:00.000Z">30/12/2026, 11:15</time></div>
+<h3><a href="https://diariodonoroeste.com.br/fatos-que-marcaram-a-mobilidade-urbana-no-brasil-em-2026/" target="_blank" rel="noopener">Fatos que marcaram a mobilidade urbana no Brasil em 2026</a></h3>
+<p>Mudanças na legislação, propostas de ampliação da gratuidade das passagens e investimentos na renovação de frotas marcaram o cenário da mobilidade urbana no…</p><span class="news-link">Leia em Diário do Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="gucci vira alvo de críticas após executivos dizerem que clientes foram ‘explorados’ jornal de brasília">
+<div class="news-meta"><span class="news-source">Jornal de Brasília · DF</span><time datetime="2026-12-30T13:53:12.000Z">30/12/2026, 10:53</time></div>
+<h3><a href="https://jornaldebrasilia.com.br/entretenimento/gucci-vira-alvo-de-criticas-apos-executivos-dizerem-que-clientes-foram-explorados/" target="_blank" rel="noopener">Gucci vira alvo de críticas após executivos dizerem que clientes foram ‘explorados’</a></h3>
+<p>A grife italiana Gucci e sua controladora francesa, Kering, enfrentam críticas após o vazamento de vídeos em que o CEO da Kering diz que os clientes que mais…</p><span class="news-link">Leia em Jornal de Brasília ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-gaucho/">Noroeste Gaúcho</a></h2><a class="more" href="/noroeste-gaucho/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="prorrogado prazo para devolução de blocos de produtor rádio progresso de ijuí">
+<div class="news-meta"><span class="news-source">Rádio Progresso de Ijuí · RS</span><time datetime="2026-12-30T15:05:43.000Z">30/12/2026, 12:05</time></div>
+<h3><a href="https://radioprogresso.com.br/prorrogado-prazo-para-devolucao-de-blocos-de-produtor/" target="_blank" rel="noopener">Prorrogado prazo para devolução de blocos de produtor</a></h3>
+<p>O prazo para devolução dos blocos de notas fiscais foi prorrogado até 15 de março de 2027 no Rio Grande do Sul. Devem ser devolvidos somente os blocos que…</p><span class="news-link">Leia em Rádio Progresso de Ijuí ↗</span>
+</article>
+<article class="news-card" data-busca="36ª cre destaca resultados na educação, quadro completo de professores e mais de r$ 6 milhões em obras nas escolas rádio progresso de ijuí">
+<div class="news-meta"><span class="news-source">Rádio Progresso de Ijuí · RS</span><time datetime="2026-12-30T14:49:30.000Z">30/12/2026, 11:49</time></div>
+<h3><a href="https://radioprogresso.com.br/36a-cre-destaca-resultados-na-educacao-quadro-completo-de-professores-e-mais-de-r-6-milhoes-em-obras-nas-escolas/" target="_blank" rel="noopener">36ª CRE destaca resultados na educação, quadro completo de professores e mais de R$ 6 milhões em obras nas escolas</a></h3>
+<p>A 36ª Coordenadoria Regional de Educação (CRE), com sede em Ijuí, encerra 2026 destacando avanços nos indicadores educacionais, reforço no quadro de…</p><span class="news-link">Leia em Rádio Progresso de Ijuí ↗</span>
+</article>
+<article class="news-card" data-busca="polícia investiga possível troca de corpos de bebês no hospital universitário de santa maria rádio progresso de ijuí">
+<div class="news-meta"><span class="news-source">Rádio Progresso de Ijuí · RS</span><time datetime="2026-12-30T14:21:19.000Z">30/12/2026, 11:21</time></div>
+<h3><a href="https://radioprogresso.com.br/policia-investiga-possivel-troca-de-corpos-de-bebes-no-hospital-universitario-de-santa-maria/" target="_blank" rel="noopener">Polícia investiga possível troca de corpos de bebês no Hospital Universitário de Santa Maria</a></h3>
+<p>A Polícia Civil investiga uma possível troca de corpos de dois bebês no Hospital Universitário de Santa Maria. O caso veio à tona após uma mulher procurar a…</p><span class="news-link">Leia em Rádio Progresso de Ijuí ↗</span>
+</article>
+<article class="news-card" data-busca="pronto-atendimento do hospital bom pastor ultrapassa 500 consultas mensais em ijuí rádio progresso de ijuí">
+<div class="news-meta"><span class="news-source">Rádio Progresso de Ijuí · RS</span><time datetime="2026-12-30T14:19:33.000Z">30/12/2026, 11:19</time></div>
+<h3><a href="https://radioprogresso.com.br/pronto-atendimento-do-hospital-bom-pastor-ultrapassa-500-consultas-mensais-em-ijui/" target="_blank" rel="noopener">Pronto-atendimento do Hospital Bom Pastor ultrapassa 500 consultas mensais em Ijuí</a></h3>
+<p>Aberto em julho deste ano, o pronto-atendimento do Hospital Bom Pastor de Ijuí já ultrapassa 500 atendimentos mensais. O serviço foi implantado inicialmente em…</p><span class="news-link">Leia em Rádio Progresso de Ijuí ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-paulista/">Noroeste Paulista</a></h2><a class="more" href="/noroeste-paulista/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="em quatro anos, governo de sp entrega 63 obras no estado com investimento de r$ 50 milhões do fid região noroeste">
+<div class="news-meta"><span class="news-source">Região Noroeste · SP</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://regiaonoroeste.com/em-quatro-anos-governo-de-sp-entrega-63-obras-no-estado-com-investimento-de-r-50-milhoes-do-fid/" target="_blank" rel="noopener">Em quatro anos, Governo de SP entrega 63 obras no Estado com investimento de R$ 50 milhões do FID</a></h3>
+<p>O Fundo Estadual de Defesa dos Interesses Difusos (FID), administrado pela Secretaria da Justiça e Cidadania (SJC) do Estado de São Paulo, aplicou R$ 50…</p><span class="news-link">Leia em Região Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="lci, lca e outros títulos de renda fixa passam a pagar 5% de imposto de renda em 2027; entenda o que muda região noroeste">
+<div class="news-meta"><span class="news-source">Região Noroeste · SP</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://regiaonoroeste.com/lci-lca-e-outros-titulos-de-renda-fixa-passam-a-pagar-5-de-imposto-de-renda-em-2027-entenda-o-que-muda/" target="_blank" rel="noopener">LCI, LCA e outros títulos de renda fixa passam a pagar 5% de Imposto de Renda em 2027; entenda o que muda</a></h3>
+<p>A partir desta sexta-feira (1º), quem realizar novas aplicações em Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA), Certificados de…</p><span class="news-link">Leia em Região Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="provão paulista seriado soma 62,2 mil vagas no ensino superior público região noroeste">
+<div class="news-meta"><span class="news-source">Região Noroeste · SP</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://regiaonoroeste.com/provao-paulista-seriado-soma-622-mil-vagas-no-ensino-superior-publico/" target="_blank" rel="noopener">Provão Paulista Seriado soma 62,2 mil vagas no ensino superior público</a></h3>
+<p>Criado em 2023 pela Secretaria da Educação do Estado de São Paulo (Seduc-SP), o Provão Paulista Seriado já disponibilizou 62,2 mil vagas em universidades e…</p><span class="news-link">Leia em Região Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="rede estadual realiza mais de 12,5 milhões de exames preventivos e 2 milhões de consultas para mulheres região noroeste">
+<div class="news-meta"><span class="news-source">Região Noroeste · SP</span><time datetime="2026-12-30T16:00:00.000Z">30/12/2026, 13:00</time></div>
+<h3><a href="https://regiaonoroeste.com/rede-estadual-realiza-mais-de-125-milhoes-de-exames-preventivos-e-2-milhoes-de-consultas-para-mulheres/" target="_blank" rel="noopener">Rede estadual realiza mais de 12,5 milhões de exames preventivos e 2 milhões de consultas para mulheres</a></h3>
+<p>Entre janeiro de 2023 e setembro de 2026, a rede pública de saúde do Estado de São Paulo realizou mais de 12,5 milhões de exames preventivos voltados ao…</p><span class="news-link">Leia em Região Noroeste ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-do-parana/">Noroeste do Paraná</a></h2><a class="more" href="/noroeste-do-parana/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="polícia civil investiga suspeitas de crimes sexuais envolvendo crianças em umuarama umuarama news">
+<div class="news-meta"><span class="news-source">Umuarama News · PR</span><time datetime="2026-12-30T13:51:27.000Z">30/12/2026, 10:51</time></div>
+<h3><a href="https://portalumuaramanews.com.br/2026/12/30/policia-civil-investiga-suspeitas-de-crimes-sexuais-envolvendo-criancas-em-umuarama/" target="_blank" rel="noopener">Polícia Civil investiga suspeitas de crimes sexuais envolvendo crianças em Umuarama</a></h3>
+<p>Dois registros envolvendo suspeitas de crimes contra a dignidade sexual, com crianças entre as possíveis vítimas, mobilizam a Polícia Civil em Umuarama. As…</p><span class="news-link">Leia em Umuarama News ↗</span>
+</article>
+<article class="news-card" data-busca="motorista fica ferida após perder o controle do carro e capotar na pr-182, em loanda umuarama news">
+<div class="news-meta"><span class="news-source">Umuarama News · PR</span><time datetime="2026-12-30T13:31:29.000Z">30/12/2026, 10:31</time></div>
+<h3><a href="https://portalumuaramanews.com.br/2026/12/30/motorista-fica-ferida-apos-perder-o-controle-do-carro-e-capotar-na-pr-182-em-loanda/" target="_blank" rel="noopener">Motorista fica ferida após perder o controle do carro e capotar na PR-182, em Loanda</a></h3>
+<p>Uma tentativa de ultrapassagem terminou em acidente na manhã de ontem (terça-feira, 29), na rodovia PR-182, em Loanda, no Noroeste do Paraná. Uma mulher ficou…</p><span class="news-link">Leia em Umuarama News ↗</span>
+</article>
+<article class="news-card" data-busca="o que as equipes já encontraram nas praias do paraná diário do noroeste">
+<div class="news-meta"><span class="news-source">Diário do Noroeste · PR</span><time datetime="2026-12-30T13:31:07.000Z">30/12/2026, 10:31</time></div>
+<h3><a href="https://diariodonoroeste.com.br/o-que-as-equipes-ja-encontraram-nas-praias-do-parana/" target="_blank" rel="noopener">O que as equipes já encontraram nas praias do Paraná</a></h3>
+<p>Bitucas de cigarro, fraldas, cacos de vidro e até objetos grandes como geladeira, tudo isso já foi retirado das praias pelas equipes da Companhia de Saneamento…</p><span class="news-link">Leia em Diário do Noroeste ↗</span>
+</article>
+<article class="news-card" data-busca="onda de calor aumenta o consumo de água em 20% diário do noroeste">
+<div class="news-meta"><span class="news-source">Diário do Noroeste · PR</span><time datetime="2026-12-30T13:26:41.000Z">30/12/2026, 10:26</time></div>
+<h3><a href="https://diariodonoroeste.com.br/onda-de-calor-aumenta-o-consumo-de-agua-em-20/" target="_blank" rel="noopener">Onda de calor aumenta o consumo de água em 20%</a></h3>
+<p>A onda de calor intenso que atingiu o Paraná entre os dias 23 e 26 de dezembro elevou em 20% a média de consumo de água no Estado. Diante do aumento da…</p><span class="news-link">Leia em Diário do Noroeste ↗</span>
+</article></div></section><aside class="parceiro" data-posicao="meio" data-regiao="" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Sua marca aqui</strong><span>Anuncie para o público do Noroeste. Conheça os formatos.</span></a></aside>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-de-minas/">Noroeste de Minas</a></h2><a class="more" href="/noroeste-de-minas/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="cursos técnicos gratuitos: selecionados têm até 21/12 para efetivar matrícula paracatu.net">
+<div class="news-meta"><span class="news-source">Paracatu.net · MG</span><time datetime="2026-12-04T00:28:45.000Z">03/12/2026, 21:28</time></div>
+<h3><a href="https://paracatu.net/39401/cursos-tecnicos-gratuitos-selecionados-tem-ate-21-12-para-efetivar-matricula/" target="_blank" rel="noopener">Cursos Técnicos Gratuitos: selecionados têm até 21/12 para efetivar matrícula</a></h3>
+<p>Para a 7ª edição do programa, o Governo de Minas ofereceu 50 mil vagas em 130 cursos técnicos, distribuídos por instituições de 181 municípios mineiros Os…</p><span class="news-link">Leia em Paracatu.net ↗</span>
+</article>
+<article class="news-card" data-busca="homem é flagrado com drogas e materiais para embalagem em joão pinheiro paracatu.net">
+<div class="news-meta"><span class="news-source">Paracatu.net · MG</span><time datetime="2026-12-01T14:20:33.000Z">01/12/2026, 11:20</time></div>
+<h3><a href="https://paracatu.net/39392/homem-e-flagrado-com-drogas-e-materiais-para-embalagem-em-joao-pinheiro/" target="_blank" rel="noopener">Homem é flagrado com drogas e materiais para embalagem em João Pinheiro</a></h3>
+<p>Um homem foi preso em flagrante por suspeita de tráfico de drogas na noite de 29 de novembro, no bairro Alvorada, em João Pinheiro. Durante o patrulhamento, a…</p><span class="news-link">Leia em Paracatu.net ↗</span>
+</article>
+<article class="news-card" data-busca="corpo é localizado em curso d’água na fazenda espalha, em paracatu paracatu.net">
+<div class="news-meta"><span class="news-source">Paracatu.net · MG</span><time datetime="2026-12-01T13:13:17.000Z">01/12/2026, 10:13</time></div>
+<h3><a href="https://paracatu.net/39386/corpo-e-localizado-em-curso-dagua-na-fazenda-espalha-em-paracatu/" target="_blank" rel="noopener">Corpo é localizado em curso d’água na Fazenda Espalha, em Paracatu</a></h3>
+<p>Um homem foi encontrado morto em um córrego na zona rural de Paracatu, na tarde de domingo (29). O corpo foi localizado por um morador na Fazenda Espalha, e a…</p><span class="news-link">Leia em Paracatu.net ↗</span>
+</article>
+<article class="news-card" data-busca="polícia recupera mercadorias furtadas e prende dois homens no alto do açude paracatu.net">
+<div class="news-meta"><span class="news-source">Paracatu.net · MG</span><time datetime="2026-11-30T13:53:26.000Z">30/11/2026, 10:53</time></div>
+<h3><a href="https://paracatu.net/39380/policia-recupera-mercadorias-furtadas-e-prende-dois-homens-no-alto-do-acude/" target="_blank" rel="noopener">Polícia recupera mercadorias furtadas e prende dois homens no Alto do Açude</a></h3>
+<p>Dois homens, de 22 e 26 anos, foram presos na noite de domingo (29), em Paracatu, suspeitos de envolvimento em um furto a um estabelecimento comercial. A ação…</p><span class="news-link">Leia em Paracatu.net ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-fluminense/">Noroeste Fluminense</a></h2><a class="more" href="/noroeste-fluminense/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="porciúncula tem 22 vagas para professores; inscrições vão até 24 de novembro itaperuna news">
+<div class="news-meta"><span class="news-source">Itaperuna News · RJ</span><time datetime="2026-11-11T14:59:48.000Z">11/11/2026, 11:59</time></div>
+<h3><a href="https://itaperunanews.com.br/porciuncula-selecao-professores-22-vagas-2026/" target="_blank" rel="noopener">Porciúncula tem 22 vagas para professores; inscrições vão até 24 de novembro</a></h3>
+<p>Edital de Porciúncula oferece 22 vagas imediatas para professores e cadastro de reserva em Arte. Inscrições gratuitas são presenciais até 24 de novembro…</p><span class="news-link">Leia em Itaperuna News ↗</span>
+</article>
+<article class="news-card" data-busca="mei: como alterar endereço, atividade e contato pelo portal oficial itaperuna news">
+<div class="news-meta"><span class="news-source">Itaperuna News · RJ</span><time datetime="2026-10-20T05:06:13.000Z">20/10/2026, 02:06</time></div>
+<h3><a href="https://itaperunanews.com.br/alterar-dados-mei-endereco-atividade-portal-oficial/" target="_blank" rel="noopener">MEI: como alterar endereço, atividade e contato pelo portal oficial</a></h3>
+<p>A atualização cadastral do MEI é gratuita. Veja o que pode mudar, como acessar o serviço pelo gov.br e por que consultar a prefeitura antes de trocar endereço…</p><span class="news-link">Leia em Itaperuna News ↗</span>
+</article>
+<article class="news-card" data-busca="pé-de-meia começa a pagar a 7ª parcela nesta segunda; veja as regras itaperuna news">
+<div class="news-meta"><span class="news-source">Itaperuna News · RJ</span><time datetime="2026-10-19T21:06:05.000Z">19/10/2026, 18:06</time></div>
+<h3><a href="https://itaperunanews.com.br/pe-de-meia-outubro-2026-setima-parcela-19-26/" target="_blank" rel="noopener">Pé-de-Meia começa a pagar a 7ª parcela nesta segunda; veja as regras</a></h3>
+<p>Pagamentos do Pé-de-Meia ocorrem de 19 a 26 de outubro conforme o mês de nascimento. O MEC também prevê parcela de aprovação para estudantes elegíveis da EJA.</p><span class="news-link">Leia em Itaperuna News ↗</span>
+</article>
+<article class="news-card" data-busca="devolução de duda no detran-rj: quando pedir e quais documentos enviar itaperuna news">
+<div class="news-meta"><span class="news-source">Itaperuna News · RJ</span><time datetime="2026-10-19T08:13:05.000Z">19/10/2026, 05:13</time></div>
+<h3><a href="https://itaperunanews.com.br/devolucao-duda-detran-rj-taxa-paga-indevidamente/" target="_blank" rel="noopener">Devolução de Duda no Detran-RJ: quando pedir e quais documentos enviar</a></h3>
+<p>Pagou Duda com código errado, não usou a taxa ou digitou o CPF incorretamente? Veja os casos informados pelo Detran-RJ, o formulário e os canais para solicitar…</p><span class="news-link">Leia em Itaperuna News ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/noroeste-cearense/">Noroeste Cearense</a></h2><a class="more" href="/noroeste-cearense/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="fabrizio gomes permanece no comando da secretaria da fazenda do ceará em 2027 sobral em revista">
+<div class="news-meta"><span class="news-source">Sobral em Revista · CE</span><time datetime="2026-12-30T14:30:47.000Z">30/12/2026, 11:30</time></div>
+<h3><a href="https://sobralemrevista.com.br/2026/12/30/fabrizio-gomes-permanece-no-comando-da-secretaria-da-fazenda-do-ceara-em-2027/" target="_blank" rel="noopener">Fabrizio Gomes permanece no comando da Secretaria da Fazenda do Ceará em 2027</a></h3>
+<p>Fabrizio Gomes continuará como titular da Secretaria da Fazenda do Ceará (Sefaz) no próximo mandato do governador Elmano de Freitas (PT), que começa em 2027. A…</p><span class="news-link">Leia em Sobral em Revista ↗</span>
+</article>
+<article class="news-card" data-busca="contas salários terão pix automático a partir de 1º de janeiro sobral em revista">
+<div class="news-meta"><span class="news-source">Sobral em Revista · CE</span><time datetime="2026-12-30T14:00:44.000Z">30/12/2026, 11:00</time></div>
+<h3><a href="https://sobralemrevista.com.br/2026/12/30/contas-salarios-terao-pix-automatico-a-partir-de-1o-de-janeiro/" target="_blank" rel="noopener">Contas salários terão pix automático a partir de 1º de janeiro</a></h3>
+<p>O Pix Automático poderá ser utilizado diretamente em contas-salário a partir de 1º de julho de 2027. A determinação faz parte da atualização das regras e…</p><span class="news-link">Leia em Sobral em Revista ↗</span>
+</article>
+<article class="news-card" data-busca="informe – vip training academia sobral em revista">
+<div class="news-meta"><span class="news-source">Sobral em Revista · CE</span><time datetime="2026-12-30T13:30:36.000Z">30/12/2026, 10:30</time></div>
+<h3><a href="https://sobralemrevista.com.br/2026/12/30/informe-vip-training-academia-33/" target="_blank" rel="noopener">INFORME – VIP TRAINING ACADEMIA</a></h3>
+<span class="news-link">Leia em Sobral em Revista ↗</span>
+</article>
+<article class="news-card" data-busca="arrecadação de multas em sobral supera r$ 10 milhões e contrasta com discurso de oscar rodrigues sobral em revista">
+<div class="news-meta"><span class="news-source">Sobral em Revista · CE</span><time datetime="2026-12-30T13:00:40.000Z">30/12/2026, 10:00</time></div>
+<h3><a href="https://sobralemrevista.com.br/2026/12/30/arrecadacao-de-multas-em-sobral-supera-r-10-milhoes-e-contrasta-com-discurso-de-oscar-rodrigues/" target="_blank" rel="noopener">Arrecadação de multas em Sobral supera R$ 10 milhões e contrasta com discurso de Oscar Rodrigues</a></h3>
+<p>A arrecadação com multas de trânsito em Sobral voltou ao centro do debate sobre a política de fiscalização do município. Em 2026, os valores já ultrapassaram…</p><span class="news-link">Leia em Sobral em Revista ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/distrito-federal/">Brasília e Noroeste DF</a></h2><a class="more" href="/distrito-federal/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="dólar abre último pregão do ano em queda, com mercado à espera de ata do fed jornal de brasília">
+<div class="news-meta"><span class="news-source">Jornal de Brasília · DF</span><time datetime="2026-12-30T13:51:23.000Z">30/12/2026, 10:51</time></div>
+<h3><a href="https://jornaldebrasilia.com.br/noticias/economia/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed/" target="_blank" rel="noopener">Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed</a></h3>
+<p>JÚLIA GALVÃO SÃO PAULO, SP (FOLHAPRESS) O dólar abriu em forte queda no último pregão do ano, nesta quarta-feira (30), com os investidores atentos à disputa…</p><span class="news-link">Leia em Jornal de Brasília ↗</span>
+</article>
+<article class="news-card" data-busca="exportação brasileira a cuba cai 28% em 2026 após eua ampliarem sanções jornal de brasília">
+<div class="news-meta"><span class="news-source">Jornal de Brasília · DF</span><time datetime="2026-12-30T13:49:06.000Z">30/12/2026, 10:49</time></div>
+<h3><a href="https://jornaldebrasilia.com.br/noticias/economia/exportacao-brasileira-a-cuba-cai-28-em-2026-apos-eua-ampliarem-sancoes/" target="_blank" rel="noopener">Exportação brasileira a Cuba cai 28% em 2026 após EUA ampliarem sanções</a></h3>
+<p>MAELI PRADO SÃO PAULO, SP (FOLHAPRESS) Quarto maior fornecedor de Cuba, que importa cerca de 70% dos alimentos que consome, o Brasil reduziu suas exportações à…</p><span class="news-link">Leia em Jornal de Brasília ↗</span>
+</article>
+<article class="news-card" data-busca="presidente de cuba diz que drones mostrados em fotos pelos eua não representavam nenhuma ameaça jornal de brasília">
+<div class="news-meta"><span class="news-source">Jornal de Brasília · DF</span><time datetime="2026-12-30T13:48:55.000Z">30/12/2026, 10:48</time></div>
+<h3><a href="https://jornaldebrasilia.com.br/noticias/mundo/presidente-de-cuba-diz-que-drones-mostrados-em-fotos-pelos-eua-nao-representavam-nenhuma-ameaca/" target="_blank" rel="noopener">Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam nenhuma ameaça</a></h3>
+<p>O presidente cubano, Miguel Díaz-Canel, afirmou nesta quarta-feira (30) que os drones mostrados em fotos por Donald Trump para justificar o ataque contra…</p><span class="news-link">Leia em Jornal de Brasília ↗</span>
+</article>
+<article class="news-card" data-busca="neymar, raphinha, rodrygo e mundo da bola prestam solidariedade após morte do goleiro diógenes jornal de brasília">
+<div class="news-meta"><span class="news-source">Jornal de Brasília · DF</span><time datetime="2026-12-30T13:48:18.000Z">30/12/2026, 10:48</time></div>
+<h3><a href="https://jornaldebrasilia.com.br/torcida/neymar-raphinha-rodrygo-e-mundo-da-bola-prestam-solidariedade-apos-morte-do-goleiro-diogenes/" target="_blank" rel="noopener">Neymar, Raphinha, Rodrygo e mundo da bola prestam solidariedade após morte do goleiro Diógenes</a></h3>
+<p>A confirmação da morte do goleiro Diógenes, nesta quarta-feira de manhã, em acidente de lancha em Búzios, causou comoção entre os jogadores brasileiros. Neymar…</p><span class="news-link">Leia em Jornal de Brasília ↗</span>
+</article></div></section>
+<section class="region-block"><div class="section-heading"><h2><a href="/brasil/">Brasil</a></h2><a class="more" href="/brasil/">Ver todas</a></div><div class="news-grid"><article class="news-card" data-busca="brasil perde 12 mil empregos em novembro; saldo do ano é positivo agência brasil">
+<div class="news-meta"><span class="news-source">Agência Brasil · BR</span><time datetime="2026-12-30T15:08:00.000Z">30/12/2026, 12:08</time></div>
+<h3><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo" target="_blank" rel="noopener">Brasil perde 12 mil empregos em novembro; saldo do ano é positivo</a></h3>
+<p>O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026 . Apesar da queda, o país acumula a criação de…</p><span class="news-link">Leia em Agência Brasil ↗</span>
+</article>
+<article class="news-card" data-busca="calor na cidade do rio leva a 10 mil atendimentos médicos agência brasil">
+<div class="news-meta"><span class="news-source">Agência Brasil · BR</span><time datetime="2026-12-30T14:56:00.000Z">30/12/2026, 11:56</time></div>
+<h3><a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/calor-na-cidade-do-rio-leva-10-mil-atendimentos-medicos" target="_blank" rel="noopener">Calor na cidade do Rio leva a 10 mil atendimentos médicos</a></h3>
+<p>A Secretaria Municipal de Saúde do Rio de Janeiro informou que entre 19 e 29 de dezembro foram registrados 7.873 atendimentos devido ao calor na rede de…</p><span class="news-link">Leia em Agência Brasil ↗</span>
+</article>
+<article class="news-card" data-busca="saúde aciona força nacional do sus para enfrentar calor extremo no rio agência brasil">
+<div class="news-meta"><span class="news-source">Agência Brasil · BR</span><time datetime="2026-12-30T13:48:00.000Z">30/12/2026, 10:48</time></div>
+<h3><a href="https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio" target="_blank" rel="noopener">Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio</a></h3>
+<p>O Ministério da Saúde acionou a Força Nacional do Sistema Único de Saúde (SUS) no Rio de Janeiro para apoiar o enfrentamento ao calor extremo na região. As…</p><span class="news-link">Leia em Agência Brasil ↗</span>
+</article>
+<article class="news-card" data-busca="corpo de goleiro do santos é encontrado após acidente em búzios agência brasil">
+<div class="news-meta"><span class="news-source">Agência Brasil · BR</span><time datetime="2026-12-30T12:47:00.000Z">30/12/2026, 09:47</time></div>
+<h3><a href="https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-em-buzios" target="_blank" rel="noopener">Corpo de goleiro do Santos é encontrado após acidente em Búzios</a></h3>
+<p>O corpo do goleiro Diógenes Vinicius da Silva, do Santos, foi encontrado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no…</p><span class="news-link">Leia em Agência Brasil ↗</span>
+</article></div></section>
+<section class="sources-section" id="fontes"><div class="section-heading"><h2>Nossas fontes</h2></div><div class="source-grid"><a class="source-card" href="https://jornalnoroeste.com.br" target="_blank" rel="noopener"><strong>Jornal Noroeste</strong><span>Noroeste Gaúcho</span></a><a class="source-card" href="https://radioprogresso.com.br" target="_blank" rel="noopener"><strong>Rádio Progresso de Ijuí</strong><span>Noroeste Gaúcho</span></a><a class="source-card" href="https://www.noroesteonline.com" target="_blank" rel="noopener"><strong>NoroesteOnline.com</strong><span>Noroeste Gaúcho</span></a><a class="source-card" href="https://regiaonoroeste.com" target="_blank" rel="noopener"><strong>Região Noroeste</strong><span>Noroeste Paulista</span></a><a class="source-card" href="https://diariodonoroeste.com.br" target="_blank" rel="noopener"><strong>Diário do Noroeste</strong><span>Noroeste do Paraná</span></a><a class="source-card" href="https://portalumuaramanews.com.br" target="_blank" rel="noopener"><strong>Umuarama News</strong><span>Noroeste do Paraná</span></a><a class="source-card" href="https://paracatu.net" target="_blank" rel="noopener"><strong>Paracatu.net</strong><span>Noroeste de Minas</span></a><a class="source-card" href="https://itaperunanews.com.br" target="_blank" rel="noopener"><strong>Itaperuna News</strong><span>Noroeste Fluminense</span></a><a class="source-card" href="https://sobralemrevista.com.br" target="_blank" rel="noopener"><strong>Sobral em Revista</strong><span>Noroeste Cearense</span></a><a class="source-card" href="https://jornaldebrasilia.com.br" target="_blank" rel="noopener"><strong>Jornal de Brasília</strong><span>Brasília e Noroeste DF</span></a><a class="source-card" href="https://agenciabrasil.ebc.com.br" target="_blank" rel="noopener"><strong>Agência Brasil</strong><span>Brasil</span></a></div></section>
+<section class="about-section" id="sobre"><h2>Sobre o portal</h2><p>O Rádios Noroeste do Brasil organiza, por região, as manchetes publicadas por veículos locais. Mostramos título, resumo curto e link: a leitura completa acontece sempre no site de quem produziu a notícia.</p>
+<h3>Este é o site de uma Rádio Noroeste?</h3><p>Não. Este é um portal independente de notícias. Há mais de uma emissora com o nome Rádio Noroeste no Brasil: veja a <a href="/radios/">lista de rádios</a> para chegar ao site de cada uma.</p>
+<h3>Seu veículo pode participar ou sair da lista?</h3><p>Sim. Envie o endereço do site e do feed RSS, ou o pedido de retirada, para <a href="mailto:perito@rogeriodossantosferreira.com.br">perito@rogeriodossantosferreira.com.br</a>.</p></section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-main"><div class="footer-brand"><strong>Rádios Noroeste do Brasil</strong><p>Portal independente de manchetes regionais. Não é uma emissora de rádio e não tem vínculo com os veículos listados.</p></div>
+<div class="footer-links"><a href="/anuncie/">Anuncie</a><a href="/termos.html">Termos de uso</a><a href="/privacidade.html">Privacidade</a><a href="/cookies.html">Cookies</a><a href="mailto:perito@rogeriodossantosferreira.com.br">Contato</a></div></div>
+<div class="wrap footer-bottom"><span>© 2026 Rádios Noroeste do Brasil</span><span>As notícias pertencem aos respectivos veículos.</span></div>
+</footer>
 </body>
 </html>
