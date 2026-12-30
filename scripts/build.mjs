@@ -105,7 +105,7 @@ const recentes = noticias.filter(n => !vistas.has(n.fonte) && vistas.add(n.fonte
 saida.set("index.html", pagina({
   caminho: "/", titulo: "Rádio Noroeste: notícias das rádios do Noroeste do Brasil",
   descricao: "Procurando rádio noroeste? Veja as notícias mais recentes das rádios Noroeste de Santa Rosa, Vazante, Goiânia e DF e de outras emissoras do Noroeste.",
-  corpo: `<section class="intro"><div><p class="eyebrow">AS RÁDIOS EM UM SÓ LUGAR</p><h1>Rádio Noroeste: notícias das <span>rádios do Noroeste</span></h1><p class="intro-copy">Portal independente com o que as rádios do Noroeste estão publicando. Procura uma emissora? <a href="/radios/">Veja as rádios por cidade</a>.</p>${selo}</div></section>
+  corpo: `<section class="intro"><div><p class="eyebrow">AS RÁDIOS EM UM SÓ LUGAR</p><h1>As notícias das <span>rádios do Noroeste</span></h1><p class="intro-copy">Portal independente com o que as rádios do Noroeste estão publicando. Procura uma emissora? <a href="/radios/">Veja as rádios por cidade</a>.</p>${selo}</div></section>
 ${menuRegioes("")}
 ${espaco("topo")}
 ${busca}

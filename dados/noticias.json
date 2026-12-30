@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-30T16:34:41.507Z",
+ "atualizado": "2026-12-30T16:45:59.729Z",
  "noticias": [
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Novo canal da PRF facilita acesso a informações sobre o trânsito nas rodovias gaúchas",
+   "link": "https://radioprogresso.com.br/novo-canal-da-prf-facilita-acesso-a-informacoes-sobre-o-transito-nas-rodovias-gauchas/",
+   "resumo": "A Polícia Rodoviária Federal (PRF) passou a oferecer um novo canal de comunicação pelo WhatsApp para manter os motoristas informados sobre as condições de…",
+   "data": "2026-12-30T16:43:02.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Quinta-feira tem previsão de temporais, granizo e ventos acima de 90 km/h no RS",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/quinta-feira-tem-previsao-de-temporais-granizo-e-ventos-acima-de-90-km-h-no-rs",
+   "resumo": "Defesa Civil alerta para chuva intensa em diferentes regiões do Estado. Acumulados podem ultrapassar 200 milímetros no Oeste, na Campanha e nas Missões.",
+   "data": "2026-12-30T16:41:00.000Z"
+  },
   {
    "fonte": "noroeste-santa-rosa",
    "titulo": "Em média, 40 quilos de drogas são apreendidos por dia, pela BM, na região",
@@ -464,13 +478,6 @@
    "data": "2026-12-30T09:00:00.000Z"
   },
   {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Free Shop Mauá lidera ranking dos maiores contribuintes do VAF de Porto Mauá",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/economia-negocios/free-shop-maua-lidera-ranking-dos-maiores-contribuintes-do-vaf-de-porto-maua",
-   "resumo": "Empresa representa 66,24% do Valor Adicionado Fiscal do município no ano-base 2025. Administração Municipal divulgou a relação dos 20 maiores contribuintes do…",
-   "data": "2026-12-30T09:00:00.000Z"
-  },
-  {
    "fonte": "uirapuru",
    "titulo": "Ano encerra com cinco mortes por atropelamento em Passo Fundo",
    "link": "https://rduirapuru.com.br/passo-fundo-reduz-atropelamentos-mas-registra-aumento-de-mortes-em-2026/",
@@ -553,13 +560,6 @@
    "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5728;hospital-sao-jose-do-avai-faz-apelo-por-doacoes-de-sangue-antes-do-ano-novo.html",
    "resumo": "Unidade de Itaperuna destaca a necessidade de doadores do tipo O positivo e terá atendimento até a véspera do Réveillon- O Hospital São José do Avaí, em…",
    "data": "2026-12-29T21:50:00.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Unijuí oferece curso de atualização para Identificadores Veiculares e Documentais",
-   "link": "https://radioprogresso.com.br/unijui-oferece-curso-de-atualizacao-para-identificadores-veiculares-e-documentais/",
-   "resumo": "A Unijuí promove, em fevereiro e março de 2027, o curso de Atualização de Identificador Veicular e Documental (IVD), voltado a profissionais que atuam nos…",
-   "data": "2026-12-29T20:43:53.000Z"
   },
   {
    "fonte": "plus-sobral",
