@@ -3,7 +3,7 @@ const mail = s => `<a href="mailto:${s.email}">${s.email}</a>`;
 const data = "<p><strong>Última atualização: dezembro de 2026.</strong></p>";
 
 export const anuncie = s => `
-<p>Divulgue sua empresa para quem acompanha as notícias do Noroeste. O anúncio pode aparecer em todo o portal ou só na região que interessa ao seu negócio.</p>
+<p>Divulgue sua empresa para quem acompanha as rádios do Noroeste. O anúncio pode aparecer em todo o portal ou só na região que interessa ao seu negócio.</p>
 <h2>Formatos</h2>
 <table><thead><tr><th>Espaço</th><th>Onde aparece</th><th>Material</th></tr></thead><tbody>
 <tr><td>Topo</td><td>Antes das manchetes</td><td>Imagem de 970 × 250 px ou título e texto</td></tr>
@@ -30,9 +30,9 @@ export const cookies = s => `${data}
 <p>Dúvidas: ${mail(s)}.</p>`;
 
 export const termos = s => `${data}
-<h2>1. O que é o portal</h2><p>O ${s.name} é um portal independente que reúne títulos, resumos curtos e links de notícias publicadas por terceiros. Não é uma emissora de rádio e não representa os veículos listados.</p>
+<h2>1. O que é o portal</h2><p>O ${s.name} é um portal independente que reúne títulos, resumos curtos e links de notícias publicadas nos sites de rádios. Não é uma emissora de rádio e não representa as rádios listadas.</p>
 <h2>2. Conteúdo de terceiros</h2><p>Notícias, marcas e demais materiais pertencem aos respectivos titulares. A responsabilidade editorial pelo conteúdo original é de quem o publicou, sem prejuízo das responsabilidades que a lei atribua ao portal. A leitura integral ocorre no site de origem.</p>
 <h2>3. Correção ou retirada</h2><p>Veículos e autores podem pedir correção, retirada de uma manchete ou exclusão da lista de fontes pelo e-mail ${mail(s)}, informando o endereço da página.</p>
-<h2>4. Disponibilidade</h2><p>As manchetes são obtidas automaticamente dos feeds das fontes. Não garantimos atualização contínua, exatidão ou permanência de conteúdos externos.</p>
+<h2>4. Disponibilidade</h2><p>As manchetes são obtidas automaticamente dos sites das rádios. Não garantimos atualização contínua, exatidão ou permanência de conteúdos externos.</p>
 <h2>5. Publicidade</h2><p>Os anúncios são identificados como publicidade e seguem as <a href="/anuncie/">regras para anunciantes</a>. As ofertas são de responsabilidade do anunciante.</p>
 <h2>6. Alterações</h2><p>Estes termos podem ser atualizados. A data da última versão aparece no início da página.</p>`;

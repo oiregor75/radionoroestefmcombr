@@ -29,3 +29,24 @@ export function lerFeed(xml, fonte, maxResumo) {
     return { fonte: fonte.id, titulo: cortar(limpar(tag(x, "title")), 200), link: urlSegura(link), resumo: cortar(resumo, maxResumo), data: Number.isNaN(+data) ? "" : data.toISOString() };
   }).filter(n => n.titulo && n.link && n.data && !/^charge\b/i.test(n.titulo));
 }
+
+// Leitores de página para rádios sem RSS. Datas no horário de Brasília.
+const iso = (d, m, a, h = "12", min = "00") => { const x = new Date(`${a.length === 2 ? "20" + a : a}-${m}-${d}T${h}:${min}:00-03:00`); return Number.isNaN(+x) ? "" : x.toISOString(); };
+const PAGINAS = {
+  iradios: { bloco: /<div class="noticia_lista">[\s\S]*?<\/h2>/g, titulo: /<h1>([\s\S]*?)<\/h1>/, data: /Postado em (\d\d)\/(\d\d)\/(\d\d)/ },
+  postcard: { bloco: /<a class="post-card"[\s\S]*?<\/a>/g, titulo: /<h2[^>]*>([\s\S]*?)<\/h2>/, data: /(\d\d)\/(\d\d)\/(\d{4}) · (\d\d):(\d\d)/ },
+  itaperuna: { bloco: /<article class="news-cate-item[\s\S]*?<\/article>/g, titulo: /<h3>([\s\S]*?)<\/h3>/, data: /(\d\d)\/(\d\d)\/(\d{4})\/ (\d\d):(\d\d)/, resumo: /<p>([\s\S]*?)<\/p>/ },
+};
+export function lerPagina(html, fonte, maxResumo) {
+  const p = PAGINAS[fonte.tipo];
+  return (html.match(p.bloco) ?? []).map(b => {
+    const d = b.match(p.data), href = b.match(/href="([^"]+)"/)?.[1];
+    let link = "";
+    try { link = urlSegura(new URL(decode(href), fonte.feed)); } catch { /* sem link válido */ }
+    return { fonte: fonte.id, titulo: cortar(limpar(b.match(p.titulo)?.[1] ?? ""), 200), link, resumo: cortar(limpar(p.resumo ? b.match(p.resumo)?.[1] ?? "" : ""), maxResumo), data: d ? iso(...d.slice(1)) : "", ...(d && !d[4] ? { semHora: true } : {}) };
+  }).filter(n => n.titulo && n.link && n.data);
+}
+export async function texto(resposta) {
+  const b = new Uint8Array(await resposta.arrayBuffer());
+  try { return new TextDecoder("utf-8", { fatal: true }).decode(b); } catch { return new TextDecoder("windows-1252").decode(b); }
+}

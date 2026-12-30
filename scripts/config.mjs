@@ -3,60 +3,50 @@ export const SITE = {
   url: "https://radionoroestefm.com.br",
   name: "Rádios Noroeste do Brasil",
   email: "perito@rogeriodossantosferreira.com.br",
-  maxPorFonte: 20,   // manchetes guardadas por fonte
-  maxDias: 75,       // idade máxima de uma manchete
+  maxPorFonte: 15,   // manchetes guardadas por fonte
   maxResumo: 160,    // resumo curto: a leitura completa é no site do veículo
 };
 
 export const REGIOES = [
   { id: "noroeste-gaucho", nome: "Noroeste Gaúcho", uf: "RS",
-    cidades: "Santa Rosa, Ijuí, Santo Ângelo, Cruz Alta e Três Passos",
-    texto: "O Noroeste do Rio Grande do Sul reúne municípios de forte produção de grãos, leite e máquinas agrícolas, na faixa próxima ao rio Uruguai e à fronteira com a Argentina." },
-  { id: "noroeste-paulista", nome: "Noroeste Paulista", uf: "SP",
-    cidades: "São José do Rio Preto, Araçatuba, Votuporanga, Fernandópolis e Jales",
-    texto: "O Noroeste Paulista tem São José do Rio Preto e Araçatuba como principais polos de serviços, saúde, comércio e agronegócio, próximo às divisas com Minas Gerais e Mato Grosso do Sul." },
-  { id: "noroeste-do-parana", nome: "Noroeste do Paraná", uf: "PR",
-    cidades: "Umuarama, Paranavaí, Cianorte e Loanda",
-    texto: "O Noroeste do Paraná é marcado pela pecuária, pela mandioca, pela cana e pela indústria do vestuário, com Umuarama, Paranavaí e Cianorte como cidades de referência." },
+    texto: "Rádios de Santa Rosa, Ijuí, São Luiz Gonzaga, Três Passos, Humaitá e Passo Fundo, no Noroeste do Rio Grande do Sul." },
   { id: "noroeste-de-minas", nome: "Noroeste de Minas", uf: "MG",
-    cidades: "Paracatu, Unaí, João Pinheiro, Buritis e Vazante",
-    texto: "O Noroeste de Minas combina grandes áreas de agricultura irrigada, pecuária e mineração, em posição estratégica entre Belo Horizonte e Brasília." },
+    texto: "Rádios de Vazante e Paracatu, no Noroeste de Minas Gerais." },
+  { id: "goiania", nome: "Goiânia", uf: "GO",
+    texto: "Notícias publicadas pela Rádio Noroeste de Goiânia." },
+  { id: "distrito-federal", nome: "Distrito Federal", uf: "DF",
+    texto: "Notícias publicadas pela Rádio Noroeste DF." },
   { id: "noroeste-fluminense", nome: "Noroeste Fluminense", uf: "RJ",
-    cidades: "Itaperuna, Santo Antônio de Pádua, Bom Jesus do Itabapoana e Miracema",
-    texto: "O Noroeste Fluminense tem Itaperuna como polo de saúde, ensino e comércio e faz divisa com Minas Gerais e Espírito Santo." },
+    texto: "Notícias da rádio de Itaperuna, principal cidade do Noroeste Fluminense." },
+  { id: "noroeste-paulista", nome: "Noroeste Paulista", uf: "SP",
+    texto: "Notícias da rádio de Votuporanga, no Noroeste Paulista." },
   { id: "noroeste-cearense", nome: "Noroeste Cearense", uf: "CE",
-    cidades: "Sobral, Tianguá, Camocim, Acaraú e Ipu",
-    texto: "O Noroeste Cearense vai da Serra da Ibiapaba ao litoral de Camocim e Acaraú, com Sobral como principal centro universitário, industrial e de serviços." },
-  { id: "distrito-federal", nome: "Brasília e Noroeste DF", uf: "DF",
-    cidades: "Brasília, incluindo o Setor Noroeste",
-    texto: "No Distrito Federal, Noroeste é também o nome de um bairro de Brasília. Aqui ficam as notícias da capital." },
-  { id: "brasil", nome: "Brasil", uf: "BR",
-    cidades: "todo o país",
-    texto: "Notícias nacionais da Agência Brasil, que ajudam a entender o que acontece nas regiões." },
+    texto: "Programas e notícias da rádio de Sobral, no Noroeste Cearense." },
 ];
 
+// Só rádios. "tipo" indica como ler: rss (padrão) ou o leitor de página em scripts/feeds.mjs.
 export const FONTES = [
-  { id: "jornal-noroeste", nome: "Jornal Noroeste", regiao: "noroeste-gaucho", site: "https://jornalnoroeste.com.br", feed: "https://jornalnoroeste.com.br/rss" },
-  { id: "radio-progresso", nome: "Rádio Progresso de Ijuí", regiao: "noroeste-gaucho", site: "https://radioprogresso.com.br", feed: "https://www.radioprogresso.com.br/feed/" },
-  { id: "noroeste-online", nome: "NoroesteOnline.com", regiao: "noroeste-gaucho", site: "https://www.noroesteonline.com", feed: "https://www.noroesteonline.com/feed/" },
-  { id: "regiao-noroeste", nome: "Região Noroeste", regiao: "noroeste-paulista", site: "https://regiaonoroeste.com", feed: "https://www.regiaonoroeste.com/feed/" },
-  { id: "diario-do-noroeste", nome: "Diário do Noroeste", regiao: "noroeste-do-parana", site: "https://diariodonoroeste.com.br", feed: "https://www.diariodonoroeste.com.br/feed/" },
-  { id: "umuarama-news", nome: "Umuarama News", regiao: "noroeste-do-parana", site: "https://portalumuaramanews.com.br", feed: "https://umuaramanews.com.br/feed/" },
-  { id: "paracatu-net", nome: "Paracatu.net", regiao: "noroeste-de-minas", site: "https://paracatu.net", feed: "https://paracatu.net/feed/" },
-  { id: "itaperuna-news", nome: "Itaperuna News", regiao: "noroeste-fluminense", site: "https://itaperunanews.com.br", feed: "https://www.itaperunanews.com.br/feed/" },
-  { id: "sobral-em-revista", nome: "Sobral em Revista", regiao: "noroeste-cearense", site: "https://sobralemrevista.com.br", feed: "https://sobralemrevista.com.br/feed/" },
-  { id: "jornal-de-brasilia", nome: "Jornal de Brasília", regiao: "distrito-federal", site: "https://jornaldebrasilia.com.br", feed: "https://jornaldebrasilia.com.br/feed/" },
-  { id: "agencia-brasil", nome: "Agência Brasil", regiao: "brasil", site: "https://agenciabrasil.ebc.com.br", feed: "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml" },
+  { id: "noroeste-santa-rosa", nome: "Rádio Noroeste FM 96,7", cidade: "Santa Rosa", regiao: "noroeste-gaucho", site: "https://jornalnoroeste.com.br/noroestefm/", feed: "https://jornalnoroeste.com.br/rss" },
+  { id: "noroeste-vazante", nome: "Rádio Noroeste FM 98,9", cidade: "Vazante", regiao: "noroeste-de-minas", site: "https://www.rnoroeste.com.br", feed: "https://www.rnoroeste.com.br/noticias", tipo: "iradios" },
+  { id: "noroeste-goiania", nome: "Rádio Noroeste", cidade: "Goiânia", regiao: "goiania", site: "https://portalnoroeste.net.br", feed: "https://portalnoroeste.net.br/posts", tipo: "postcard" },
+  { id: "noroeste-df", nome: "Rádio Noroeste DF", cidade: "Brasília", regiao: "distrito-federal", site: "https://www.radionoroestedf.com.br", feed: "https://www.radionoroestedf.com.br/noticias", tipo: "iradios" },
+  { id: "mais-fm", nome: "Mais FM", cidade: "Santa Rosa", regiao: "noroeste-gaucho", site: "https://maisfm.net", feed: "https://maisfm.net/feed/" },
+  { id: "radio-progresso", nome: "Rádio Progresso", cidade: "Ijuí", regiao: "noroeste-gaucho", site: "https://radioprogresso.com.br", feed: "https://radioprogresso.com.br/feed/" },
+  { id: "grupo-reporter", nome: "Grupo Repórter", cidade: "Ijuí", regiao: "noroeste-gaucho", site: "https://www.gruporeporter.com.br", feed: "https://www.gruporeporter.com.br/feed/" },
+  { id: "radio-mundial", nome: "Rádio Mundial", cidade: "Ijuí", regiao: "noroeste-gaucho", site: "https://mundial.fm.br", feed: "https://mundial.fm.br/feed/" },
+  { id: "alto-uruguai", nome: "Rádio Alto Uruguai", cidade: "Humaitá e Três Passos", regiao: "noroeste-gaucho", site: "https://radioaltouruguai.com.br", feed: "https://radioaltouruguai.com.br/feed/" },
+  { id: "sao-luiz", nome: "Rádio São Luiz", cidade: "São Luiz Gonzaga", regiao: "noroeste-gaucho", site: "https://radiosaoluiz.com", feed: "https://www.radiosaoluiz.com/feed/" },
+  { id: "uirapuru", nome: "Rádio Uirapuru", cidade: "Passo Fundo", regiao: "noroeste-gaucho", site: "https://rduirapuru.com.br", feed: "https://rduirapuru.com.br/feed/" },
+  { id: "unica-paracatu", nome: "Única FM 92,5", cidade: "Paracatu", regiao: "noroeste-de-minas", site: "https://unicanoar.com.br", feed: "https://unicanoar.com.br/feed/" },
+  { id: "itaperuna-96", nome: "Rádio Itaperuna 96 FM", cidade: "Itaperuna", regiao: "noroeste-fluminense", site: "https://radioitaperuna96fm.com.br", feed: "https://radioitaperuna96fm.com.br/noticias", tipo: "itaperuna" },
+  { id: "clube-92", nome: "Clube 92 FM", cidade: "Votuporanga", regiao: "noroeste-paulista", site: "https://www.clube92.com.br", feed: "https://www.clube92.com.br/rss.php" },
+  { id: "plus-sobral", nome: "Plus FM 105,1", cidade: "Sobral", regiao: "noroeste-cearense", site: "https://www.plusfm.com.br", feed: "https://www.plusfm.com.br/feed/" },
 ];
 
-// Emissoras sem feed de notícias: aparecem só como link, na página Rádios.
-export const RADIOS = [
-  { nome: "Rádio Noroeste FM 96,7", local: "Santa Rosa, RS", site: "https://jornalnoroeste.com.br/noroestefm/" },
-  { nome: "Rádio Noroeste FM 98,9", local: "Vazante, MG", site: "https://rnoroeste.com.br" },
-  { nome: "Rádio Noroeste", local: "Goiânia, GO", site: "https://portalnoroeste.net.br" },
-  { nome: "Rádio Noroeste DF", local: "Distrito Federal", site: "https://www.radionoroestedf.com.br" },
+// Rádios só com link, na página Rádios. A Missioneira não autoriza reprodução: não incluir em FONTES.
+export const SO_LINK = [
   { nome: "Rádio Noroeste SP", local: "São Paulo (Instagram)", site: "https://www.instagram.com/radionoroestesp" },
   { nome: "Rádio Noroeste Alegria", local: "", site: "https://www.radionoroestealegria.com.br" },
   { nome: "Rádio Noroeste (web rádio)", local: "Internet", site: "https://radionoroeste.net" },
-  { nome: "Rádio Progresso de Ijuí", local: "Ijuí, RS", site: "https://radioprogresso.com.br" },
+  { nome: "Rádio Missioneira", local: "São Luiz Gonzaga, RS", site: "https://www.radiomissioneira.com" },
 ];

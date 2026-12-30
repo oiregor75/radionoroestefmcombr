@@ -1,7 +1,7 @@
 // Busca os feeds e gera o site estático. Uso: node scripts/build.mjs [--offline]
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { SITE, REGIOES, FONTES, RADIOS } from "./config.mjs";
-import { lerFeed } from "./feeds.mjs";
+import { SITE, REGIOES, FONTES, SO_LINK } from "./config.mjs";
+import { cortar, lerFeed, lerPagina, texto as corpoDe } from "./feeds.mjs";
 import { privacidade, cookies, termos, anuncie } from "./textos.mjs";
 
 const raiz = new URL("../", import.meta.url);
@@ -13,7 +13,7 @@ const e = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&
 async function buscar(fonte) {
   const r = await fetch(fonte.feed, { headers: { "user-agent": "Mozilla/5.0 (compatible; NewsFeedReader/1.0)" }, signal: AbortSignal.timeout(20000) });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
-  const lidas = lerFeed(await r.text(), fonte, SITE.maxResumo);
+  const lidas = (fonte.tipo ? lerPagina : lerFeed)(await corpoDe(r), fonte, SITE.maxResumo);
   if (!lidas.length) throw new Error("feed sem notícias");
   return lidas;
 }
@@ -25,13 +25,13 @@ const listas = await Promise.all(FONTES.map(async f => {
   let novas = [];
   try { novas = await buscar(f); console.log(`ok     ${f.nome}: ${novas.length}`); }
   catch (err) { console.log(`FALHA  ${f.nome}: ${err.message} (mantidas ${antigas.length} anteriores)`); }
-  const porLink = new Map([...antigas, ...novas].map(n => [n.link, n]));
-  return [...porLink.values()].filter(n => +new Date(n.data) > agora - SITE.maxDias * 864e5 && +new Date(n.data) < agora + 36e5)
+  const porLink = new Map([...novas, ...antigas.filter(a => !novas.some(n => n.link === a.link))].map(n => [n.link, n]));
+  return [...porLink.values()].filter(n => +new Date(n.data) < agora + 36e5)
     .sort((a, b) => b.data.localeCompare(a.data)).slice(0, SITE.maxPorFonte);
 }));
 const vistos = new Set();
-const noticias = listas.flat().sort((a, b) => b.data.localeCompare(a.data) || a.link.localeCompare(b.link))
-  .filter(n => { const k = n.titulo.toLowerCase(); return !vistos.has(k) && vistos.add(k); });
+const noticias = listas.flat().sort((a, b) => b.data.localeCompare(a.data))
+  .filter(n => { const k = n.fonte + n.titulo.toLowerCase(); return !vistos.has(k) && vistos.add(k); });
 if (!noticias.length) throw new Error("Nenhuma notícia disponível: site não foi alterado.");
 const mudou = JSON.stringify(noticias) !== JSON.stringify(anterior.noticias);
 const atualizado = mudou || !anterior.atualizado ? new Date().toISOString() : anterior.atualizado;
@@ -39,16 +39,18 @@ const atualizado = mudou || !anterior.atualizado ? new Date().toISOString() : an
 const fonteDe = Object.fromEntries(FONTES.map(f => [f.id, f]));
 const regiaoDe = Object.fromEntries(REGIOES.map(r => [r.id, r]));
 const daRegiao = id => noticias.filter(n => fonteDe[n.fonte].regiao === id);
+const RADIOS = [...FONTES.map(f => ({ nome: f.nome, local: `${f.cidade}, ${regiaoDe[f.regiao].uf}`, site: f.site })), ...SO_LINK];
+const fmtDia = d => new Date(d).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric" });
 const fmt = d => new Date(d).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 
-const cartao = (n, h = "h3") => { const f = fonteDe[n.fonte]; return `<article class="news-card" data-busca="${e((n.titulo + " " + f.nome).toLowerCase())}">
-<div class="news-meta"><span class="news-source">${e(f.nome)} · ${e(regiaoDe[f.regiao].uf)}</span><time datetime="${n.data}">${fmt(n.data)}</time></div>
+const cartao = (n, h = "h3") => { const f = fonteDe[n.fonte]; return `<article class="news-card" data-busca="${e(`${n.titulo} ${f.nome} ${f.cidade}`.toLowerCase())}">
+<div class="news-meta"><span class="news-source">${e(f.nome)} · ${e(f.cidade)}, ${regiaoDe[f.regiao].uf}</span><time datetime="${n.semHora ? n.data.slice(0, 10) : n.data}">${n.semHora ? fmtDia(n.data) : fmt(n.data)}</time></div>
 <${h}><a href="${e(n.link)}" target="_blank" rel="noopener">${e(n.titulo)}</a></${h}>
 ${n.resumo ? `<p>${e(n.resumo)}</p>` : ""}<span class="news-link">Leia em ${e(f.nome)} ↗</span>
 </article>`; };
 const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Espaço para anúncios</strong><span>Anuncie aqui</span></a></aside>`;
 const menuRegioes = atual => `<nav class="regions" aria-label="Regiões"><a href="/"${atual === "" ? ' aria-current="page"' : ""}>Todas</a>${REGIOES.map(r => `<a href="/${r.id}/"${atual === r.id ? ' aria-current="page"' : ""}>${e(r.nome)}</a>`).join("")}</nav>`;
-const busca = `<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar manchetes por palavra ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>`;
+const busca = `<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar por palavra, rádio ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>`;
 
 function pagina({ caminho, titulo, descricao, corpo, dados = [], indexar = true }) {
   const url = SITE.url + caminho;
@@ -78,16 +80,16 @@ ${indexar ? `<link rel="canonical" href="${url}">` : '<meta name="robots" conten
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">RNB</span><span><strong>${e(SITE.name)}</strong><small>NOTÍCIAS DE CADA NOROESTE</small></span></a>
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">RNB</span><span><strong>${e(SITE.name)}</strong><small>NOTÍCIAS DAS RÁDIOS DO NOROESTE</small></span></a>
 <nav class="main-nav" aria-label="Navegação principal"><a href="/">Notícias</a><a href="/radios/">Rádios</a><a href="/#sobre">Sobre</a><a class="cta" href="/anuncie/">Anuncie</a></nav>
 </div></header>
 <main class="wrap" id="conteudo">
 ${corpo}
 </main>
 <footer class="site-footer">
-<div class="wrap footer-main"><div class="footer-brand"><strong>${e(SITE.name)}</strong><p>Portal independente de manchetes regionais. Não é uma emissora de rádio e não tem vínculo com os veículos listados.</p></div>
+<div class="wrap footer-main"><div class="footer-brand"><strong>${e(SITE.name)}</strong><p>Portal independente. Não é uma emissora de rádio e não tem vínculo com as rádios listadas.</p></div>
 <div class="footer-links"><a href="/anuncie/">Anuncie</a><a href="/termos.html">Termos de uso</a><a href="/privacidade.html">Privacidade</a><a href="/cookies.html">Cookies</a><a href="mailto:${SITE.email}">Contato</a></div></div>
-<div class="wrap footer-bottom"><span>© ${new Date(atualizado).getFullYear()} ${e(SITE.name)}</span><span>As notícias pertencem aos respectivos veículos.</span></div>
+<div class="wrap footer-bottom"><span>© ${new Date(atualizado).getFullYear()} ${e(SITE.name)}</span><span>As notícias pertencem às respectivas rádios.</span></div>
 </footer>
 </body>
 </html>
@@ -97,39 +99,37 @@ const trilha = (nome, caminho) => ({ "@context": "https://schema.org", "@type": 
 const selo = `<p class="updated"><span class="live-dot"></span>Atualizado em <time datetime="${atualizado}">${fmt(atualizado)}</time> (horário de Brasília)</p>`;
 
 const saida = new Map();
-// Início: destaques recentes (1 por fonte) e um bloco por região
-const cont = {};
-const destaques = noticias.filter(n => (cont[n.fonte] = (cont[n.fonte] ?? 0) + 1) <= 1).slice(0, 8);
-const emDestaque = new Set(destaques);
+// Início: a notícia mais recente de cada rádio e um bloco por região, sempre da mais nova para a mais antiga
+const vistas = new Set();
+const recentes = noticias.filter(n => !vistas.has(n.fonte) && vistas.add(n.fonte));
 saida.set("index.html", pagina({
-  caminho: "/", titulo: "Rádio Noroeste: notícias e emissoras do Noroeste do Brasil",
-  descricao: "Procurando rádio noroeste? Portal independente com notícias do Noroeste de RS, SP, PR, MG, RJ, CE e DF e a lista das emissoras Rádio Noroeste por cidade.",
-  corpo: `<section class="intro"><div><p class="eyebrow">INFORMAÇÃO REGIONAL EM UM SÓ LUGAR</p><h1>Rádio Noroeste: notícias de cada <span>Noroeste do Brasil</span></h1><p class="intro-copy">Portal independente com manchetes de jornais, rádios e portais regionais. Procura uma emissora? <a href="/radios/">Veja as rádios Noroeste por cidade</a>.</p>${selo}</div></section>
+  caminho: "/", titulo: "Rádio Noroeste: notícias das rádios do Noroeste do Brasil",
+  descricao: "Procurando rádio noroeste? Veja as notícias mais recentes das rádios Noroeste de Santa Rosa, Vazante, Goiânia e DF e de outras emissoras do Noroeste.",
+  corpo: `<section class="intro"><div><p class="eyebrow">AS RÁDIOS EM UM SÓ LUGAR</p><h1>Rádio Noroeste: notícias das <span>rádios do Noroeste</span></h1><p class="intro-copy">Portal independente com o que as rádios do Noroeste estão publicando. Procura uma emissora? <a href="/radios/">Veja as rádios por cidade</a>.</p>${selo}</div></section>
 ${menuRegioes("")}
 ${espaco("topo")}
 ${busca}
-<section><div class="section-heading"><h2>Últimas notícias</h2></div><div class="news-grid">${destaques.map(n => cartao(n)).join("\n")}</div></section>
-${REGIOES.map((r, i) => { const l = daRegiao(r.id).filter(n => !emDestaque.has(n)).slice(0, 4); return l.length ? `<section class="region-block"><div class="section-heading"><h2><a href="/${r.id}/">${e(r.nome)}</a></h2><a class="more" href="/${r.id}/">Ver todas</a></div><div class="news-grid">${l.map(n => cartao(n)).join("\n")}</div></section>${i === 2 ? espaco("meio") : ""}` : ""; }).join("\n")}
-<section class="sources-section" id="fontes"><div class="section-heading"><h2>Nossas fontes</h2></div><div class="source-grid">${FONTES.map(f => `<a class="source-card" href="${e(f.site)}" target="_blank" rel="noopener"><strong>${e(f.nome)}</strong><span>${e(regiaoDe[f.regiao].nome)}</span></a>`).join("")}</div></section>
-<section class="about-section" id="sobre"><h2>Sobre o portal</h2><p>O ${e(SITE.name)} organiza, por região, as manchetes publicadas por veículos locais. Mostramos título, resumo curto e link: a leitura completa acontece sempre no site de quem produziu a notícia.</p>
-<h3>Este é o site de uma Rádio Noroeste?</h3><p>Não. Este é um portal independente de notícias. Há mais de uma emissora com o nome Rádio Noroeste no Brasil: veja a <a href="/radios/">lista de rádios</a> para chegar ao site de cada uma.</p>
-<h3>Seu veículo pode participar ou sair da lista?</h3><p>Sim. Envie o endereço do site e do feed RSS, ou o pedido de retirada, para <a href="mailto:${SITE.email}">${SITE.email}</a>.</p></section>`,
+<section class="region-block"><div class="section-heading"><h2>Brasil: a mais recente de cada rádio</h2></div><div class="news-grid">${recentes.map(n => cartao(n)).join("\n")}</div></section>
+${REGIOES.map((r, i) => { const l = daRegiao(r.id).slice(0, 6); return l.length ? `<section class="region-block"><div class="section-heading"><h2><a href="/${r.id}/">${e(r.nome)} (${r.uf})</a></h2><a class="more" href="/${r.id}/">Ver todas</a></div><div class="news-grid">${l.map(n => cartao(n)).join("\n")}</div></section>${i === 1 ? espaco("meio") : ""}` : ""; }).join("\n")}
+<section class="about-section" id="sobre"><h2>Sobre o portal</h2><p>O ${e(SITE.name)} reúne as notícias publicadas nos sites das rádios. Mostramos título, resumo curto e link: a leitura completa acontece sempre no site da emissora.</p>
+<h3>Este é o site de uma Rádio Noroeste?</h3><p>Não. Este é um portal independente. Há mais de uma emissora com o nome Rádio Noroeste no Brasil: veja a <a href="/radios/">lista de rádios</a> para chegar ao site de cada uma.</p>
+<h3>Sua rádio pode participar ou sair da lista?</h3><p>Sim. Envie o endereço do site, ou o pedido de retirada, para <a href="mailto:${SITE.email}">${SITE.email}</a>.</p></section>`,
 }));
 
 for (const r of REGIOES) {
   const l = daRegiao(r.id), caminho = `/${r.id}/`;
   const fs = FONTES.filter(f => f.regiao === r.id);
-  const nome = r.id === "brasil" ? "Notícias do Brasil" : r.id === "distrito-federal" ? "Notícias de Brasília e do Noroeste DF" : `Notícias do ${r.nome}`;
+  const nome = r.id === "goiania" ? "Rádio Noroeste de Goiânia: notícias" : r.id === "distrito-federal" ? "Rádio Noroeste DF: notícias" : `Rádios do ${r.nome}: notícias`;
   saida.set(`${r.id}/index.html`, pagina({
-    caminho, titulo: `${nome}${r.uf === "BR" ? "" : ` (${r.uf})`} | ${SITE.name}`,
-    descricao: `${nome}: últimas manchetes de ${r.cidades}. Fontes: ${fs.map(f => f.nome).join(", ")}.`,
+    caminho, titulo: `${nome}${r.uf === "DF" ? "" : ` (${r.uf})`} | Rádios Noroeste`,
+    descricao: cortar(`${r.texto} Notícias mais recentes de ${fs.map(f => f.nome).join(", ")}.`, 158),
     dados: [trilha(r.nome, caminho)],
-    corpo: `<section class="intro"><div><p class="eyebrow">${r.uf === "BR" ? "NACIONAL" : r.uf}</p><h1>${e(nome)}</h1><p class="intro-copy">${e(r.texto)}</p>${r.uf === "BR" ? "" : `<p class="intro-copy">Cidades de referência: ${e(r.cidades)}.</p>`}${selo}</div></section>
+    corpo: `<section class="intro"><div><p class="eyebrow">${r.uf}</p><h1>${e(nome)}</h1><p class="intro-copy">${e(r.texto)}</p>${selo}</div></section>
 ${menuRegioes(r.id)}
 ${espaco("topo", r.id)}
 ${busca}
-${l.length ? `<div class="news-grid">${l.slice(0, 8).map(n => cartao(n, "h2")).join("\n")}</div>${l.length > 8 ? `${espaco("meio", r.id)}<div class="news-grid">${l.slice(8, 40).map(n => cartao(n, "h2")).join("\n")}</div>` : ""}` : `<p class="notice">Sem manchetes recentes desta região. Visite as fontes abaixo.</p>`}
-<section class="sources-section"><div class="section-heading"><h2>Fontes desta página</h2></div><div class="source-grid">${fs.map(f => `<a class="source-card" href="${e(f.site)}" target="_blank" rel="noopener"><strong>${e(f.nome)}</strong><span>Visitar site ↗</span></a>`).join("")}</div></section>`,
+${l.length ? `<div class="news-grid">${l.slice(0, 8).map(n => cartao(n, "h2")).join("\n")}</div>${l.length > 8 ? `${espaco("meio", r.id)}<div class="news-grid">${l.slice(8).map(n => cartao(n, "h2")).join("\n")}</div>` : ""}` : `<p class="notice">Sem notícias no momento. Visite as rádios abaixo.</p>`}
+<section class="sources-section"><div class="section-heading"><h2>Rádios desta página</h2></div><div class="source-grid">${fs.map(f => `<a class="source-card" href="${e(f.site)}" target="_blank" rel="noopener"><strong>${e(f.nome)}</strong><span>Visitar site ↗</span></a>`).join("")}</div></section>`,
   }));
 }
 
