@@ -1,6 +1,146 @@
 {
- "atualizado": "2026-12-30T16:45:59.729Z",
+ "atualizado": "2026-12-30T19:57:48.413Z",
  "noticias": [
+  {
+   "fonte": "itaperuna-96",
+   "titulo": "Ponte do Claudão ficará fechada para o Réveillon em Itaperuna",
+   "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5732;ponte-do-claudao-ficara-fechada-para-o-reveillon-em-itaperuna.html",
+   "resumo": "Interdição começa nesta quarta-feira (30), às 20h, e vai até sexta-feira (1º de janeiro), às 8h; motoristas e pedestres devem usar vias alternativas- A…",
+   "data": "2026-12-30T19:47:00.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Novo vendaval provoca queda de árvores, danos em veículos e interrupção de energia em Ijuí e região",
+   "link": "https://mundial.fm.br/novo-vendaval-provoca-queda-de-arvores-danos-em-veiculos-e-interrupcao-de-energia-em-ijui-e-regiao/",
+   "resumo": "Um forte vendaval atingiu Ijuí e municípios da região na tarde desta quarta-feira (30), provocando diversos estragos, com queda de árvores, danos em veículos…",
+   "data": "2026-12-30T19:45:31.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Acidente entre dois carros deixa três pessoas feridas no Centro de Ijuí",
+   "link": "https://radioprogresso.com.br/acidente-entre-dois-carros-deixa-tres-pessoas-feridas-no-centro-de-ijui/",
+   "resumo": "Um acidente de trânsito envolvendo dois automóveis deixou três pessoas feridas no Centro de Ijuí. A colisão foi registrada no cruzamento das ruas Benjamin…",
+   "data": "2026-12-30T19:43:02.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Corsan monitora retorno da energia elétrica em Cruz Alta para reativar abastecimento de água em bairros afetados",
+   "link": "https://radioprogresso.com.br/corsan-monitora-retorno-da-energia-eletrica-em-cruz-alta-para-reativar-abastecimento-de-agua-em-bairros-afetados/",
+   "resumo": "A Corsan monitora, nesta quarta-feira, 30, o restabelecimento da energia elétrica para retomar o bombeamento de captação de água no Rio Lajeado da Cruz para…",
+   "data": "2026-12-30T19:34:20.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Rajadas de vento provocam danos em diferentes bairros de Passo Fundo nesta quarta-feira",
+   "link": "https://rduirapuru.com.br/rajadas-de-vento-provocam-danos-em-diferentes-bairros-de-passo-fundo-nesta-quarta-feira/",
+   "resumo": "A tarde desta quarta-feira (30) foi marcada por fortes rajadas de vento em Passo Fundo, que provocaram danos em diferentes pontos da cidade. No quartel do…",
+   "data": "2026-12-30T19:28:08.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "URGENTE: Árvore cai sobre carro e deixa uma pessoa morta na RS-331, em Gaurama",
+   "link": "https://rduirapuru.com.br/urgente-arvore-cai-sobre-carro-e-deixa-uma-pessoa-morta-na-rs-331-em-gaurama/",
+   "resumo": "Um acidente registrado na tarde desta quarta-feira (30) na RS-331, no trecho entre Erechim e Gaurama, no Norte do Rio Grande do Sul, deixou uma pessoa morta e…",
+   "data": "2026-12-30T19:24:08.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Temporal causa danos na rede elétrica da Ceriluz no interior de Augusto Pestana",
+   "link": "https://radioprogresso.com.br/temporal-causa-danos-na-rede-eletrica-da-ceriluz-no-interior-de-augusto-pestana/",
+   "resumo": "As redes da Ceriluz foram novamente atingidas por um temporal, com chuvas acompanhadas de ventos, que provocaram danos à infraestrutura de distribuição de…",
+   "data": "2026-12-30T19:12:08.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Com incentivo do Pé-de-Meia, abandono escolar no ensino médio público cai 61% no Brasil em três anos",
+   "link": "https://radioaltouruguai.com.br/com-incentivo-do-pe-de-meia-abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos/",
+   "resumo": "Impulsionado por políticas públicas federais de permanência estudantil – como o programa Pé-de-Meia –, o abandono escolar no ensino médio da rede pública…",
+   "data": "2026-12-30T18:56:44.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Rodovias do RS devem receber mais de 724 mil veículos durante o feriadão de Ano Novo",
+   "link": "https://rduirapuru.com.br/rodovias-do-rs-devem-receber-mais-de-724-mil-veiculos-durante-o-feriadao-de-ano-novo/",
+   "resumo": "Mais de 724 mil veículos devem circular pelas principais rodovias administradas pela Empresa Gaúcha de Rodovias (EGR) durante o feriadão de Ano Novo. A…",
+   "data": "2026-12-30T18:54:43.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Hospital São Vicente de Paulo utiliza tecnologia inédita no interior do RS para tratar arritmia cardíaca",
+   "link": "https://rduirapuru.com.br/hospital-sao-vicente-de-paulo-utiliza-tecnologia-inedita-no-interior-do-rs-para-tratar-arritmia-cardiaca/",
+   "resumo": "O tratamento de arritmias cardíacas ganhou uma nova alternativa tecnológica em Passo Fundo. O Hospital São Vicente de Paulo (HSVP) realizou um procedimento…",
+   "data": "2026-12-30T18:53:23.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Vendaval volta causar prejuízos em Ijuí, Jóia, Cruz Alta e São Luiz Gonzaga",
+   "link": "https://radioprogresso.com.br/vendaval-volta-causar-prejuizos-em-ijui-cruz-alta-e-sao-luiz-gonzaga/",
+   "resumo": "Ijuí, Cruz Alta e São Luiz Gonzaga voltaram a registrar problemas com vendavais. Foi no começo da tarde de hoje. Em Ijuí, rajadas de vento derrubaram uma…",
+   "data": "2026-12-30T18:49:39.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Tragédia em Búzios: polícia investiga falta de coletes salva-vidas em lancha que transportava família de goleiro do Santos",
+   "link": "https://rduirapuru.com.br/tragedia-em-buzios-policia-investiga-falta-de-coletes-salva-vidas-em-lancha-que-transportava-familia-de-goleiro-do-santos/",
+   "resumo": "A Polícia Civil investiga possíveis irregularidades na lancha envolvida no acidente que matou quatro pessoas na região da Praia dos Ossos, em Armação dos…",
+   "data": "2026-12-30T18:43:48.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Moraes mantém pena de 27 anos de Bolsonaro e afasta parte dos benefícios da Lei da Dosimetria",
+   "link": "https://rduirapuru.com.br/moraes-mantem-pena-de-27-anos-de-bolsonaro-e-afasta-parte-dos-beneficios-da-lei-da-dosimetria/",
+   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu manter a condenação de 27 anos e três meses de prisão imposta ao ex-presidente Jair…",
+   "data": "2026-12-30T18:43:17.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Daniel Vorcaro segue internado em hospital de Brasília após biópsia para investigar alterações abdominais",
+   "link": "https://rduirapuru.com.br/daniel-vorcaro-segue-internado-em-hospital-de-brasilia-apos-biopsia-para-investigar-alteracoes-abdominais/",
+   "resumo": "O empresário Daniel Vorcaro, ex-proprietário do Banco Master, permanece internado em um hospital particular de Brasília nesta quarta-feira (30). Ele foi…",
+   "data": "2026-12-30T18:42:51.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Queda de árvores deixa em meia pista a RSC-153 entre Passo Fundo e Ernestina",
+   "link": "https://rduirapuru.com.br/queda-de-arvores-deixa-em-meia-pista-a-rsc-153-entre-passo-fundo-e-ernestina/",
+   "resumo": "A queda de pelo menos três árvores de grande porte provocou o bloqueio total da RSC-153, no trecho entre Passo Fundo e Ernestina, na tarde desta quarta-feira…",
+   "data": "2026-12-30T18:42:21.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Moraes diz que Lei da Dosimetria não se aplica a Bolsonaro e mantém pena de 27 anos e três meses por trama golpista",
+   "link": "https://radioaltouruguai.com.br/moraes-diz-que-lei-da-dosimetria-nao-se-aplica-a-bolsonaro-e-mantem-pena-de-27-anos-e-tres-meses-por-trama-golpista/",
+   "resumo": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes manteve a pena de Jair Bolsonaro pela condenação na chamada trama golpista. O magistrado…",
+   "data": "2026-12-30T18:42:06.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Coreia do Norte anuncia posicionamento de mísseis intercontinentais e faz advertência aos Estados Unidos",
+   "link": "https://rduirapuru.com.br/coreia-do-norte-anuncia-posicionamento-de-misseis-intercontinentais-e-faz-advertencia-aos-estados-unidos/",
+   "resumo": "O líder da Coreia do Norte, Kim Jong-un, anunciou nesta quarta-feira (30) que o país posicionou sistemas móveis e subterrâneos de mísseis balísticos…",
+   "data": "2026-12-30T18:41:09.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "PRF lança canal de WhatsApp para informar motoristas sobre condições das rodovias federais no RS",
+   "link": "https://radioaltouruguai.com.br/prf-lanca-canal-de-whatsapp-para-informar-motoristas-sobre-condicoes-das-rodovias-federais-no-rs/",
+   "resumo": "A Polícia Rodoviária Federal (PRF) lança um novo canal de comunicação pelo WhatsApp voltado aos motoristas que trafegam pelas rodovias federais do Rio Grande…",
+   "data": "2026-12-30T18:36:36.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Polícia Civil investiga ataque a tiros contra adolescente de 14 anos em Santa Maria",
+   "link": "https://radioprogresso.com.br/policia-civil-investiga-ataque-a-tiros-contra-adolescente-de-14-anos-em-santa-maria/",
+   "resumo": "Um adolescente de 14 anos ficou gravemente ferido após ser baleado por um grupo de homens que invadiu uma residência se passando por policiais, no bairro…",
+   "data": "2026-12-30T18:23:11.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Soja avança em floração e já inicia formação de vagens na região de Ijuí",
+   "link": "https://radioprogresso.com.br/soja-avanca-em-floracao-e-ja-inicia-formacao-de-vagens-na-regiao-de-ijui/",
+   "resumo": "Cerca de 18% da soja está em floração e início de formação de vagens dentre os 44 municípios do escritório regional da Emater, com sede em Ijuí, abrangência de…",
+   "data": "2026-12-30T17:18:46.000Z"
+  },
   {
    "fonte": "radio-progresso",
    "titulo": "Novo canal da PRF facilita acesso a informações sobre o trânsito nas rodovias gaúchas",
@@ -164,7 +304,7 @@
   },
   {
    "fonte": "uirapuru",
-   "titulo": "Análise descarta mpox nos quatro casos suspeitos investigados em passo fundo",
+   "titulo": "Análise descarta Mpox nos quatro casos suspeitos investigados em Passo Fundo",
    "link": "https://rduirapuru.com.br/analise-descarta-mpox-nos-quatro-casos-suspeitos-investigados-em-passo-fundo/",
    "resumo": "Os quatro casos suspeitos de Mpox investigados em Passo Fundo foram descartados após a divulgação dos resultados dos exames laboratoriais. A informação foi…",
    "data": "2026-12-30T13:38:43.000Z"
@@ -275,13 +415,6 @@
    "data": "2026-12-30T12:48:31.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Prefeitura de Ijuí e parte de repartições municipais da região encerram hoje expediente em 2026",
-   "link": "https://radioprogresso.com.br/prefeitura-de-ijui-e-parte-de-reparticoes-municipais-da-regiao-encerram-hoje-expediente-em-2026/",
-   "resumo": "Assim como os bancos, hoje será o último dia do ano de funcionamento da prefeitura de Ijuí, Demei e Câmara de Vereadores, pois amanhã, 31, haverá ponto…",
-   "data": "2026-12-30T12:38:19.000Z"
-  },
-  {
    "fonte": "sao-luiz",
    "titulo": "Administração de São Pedro do Butiá detalha investimentos e prioridades para o próximo ano",
    "link": "https://radiosaoluiz.com/2026/12/30/administracao-de-sao-pedro-do-butia-detalha-investimentos-e-prioridades-para-o-proximo-ano/",
@@ -294,13 +427,6 @@
    "link": "https://radioaltouruguai.com.br/diogenes-goleiro-do-santos-morre-aos-25-anos/",
    "resumo": "O goleiro Diógenes, do Santos, morreu aos 25 anos após um acidente de lancha na última terça-feira (29), na Praia dos Ossos, em Armação dos Búzios, no litoral…",
    "data": "2026-12-30T12:34:02.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Bozano aparece na lista da Defesa Civil como município mais afetado por últimos temporais no RS",
-   "link": "https://radioprogresso.com.br/bozano-aparece-na-lista-da-defesa-civil-como-municipio-mais-afetado-por-ultimos-temporais-no-rs/",
-   "resumo": "Conforme o mais recente relatório da Defesa Civil do Rio Grande do Sul, divulgado hoje pela manhã, Bozano é o município do Estado mais afetado por temporais…",
-   "data": "2026-12-30T12:22:35.000Z"
   },
   {
    "fonte": "radio-mundial",
@@ -366,25 +492,11 @@
    "data": "2026-12-30T11:30:57.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Quarta-feira, 30, é o último dia de funcionamento dos bancos nesse ano e fim do prazo para pagar IPVA à vista",
-   "link": "https://radioprogresso.com.br/quarta-feira-30-e-o-ultimo-dia-de-funcionamento-dos-bancos-nesse-ano-e-fim-do-prazo-para-pagar-ipva-a-vista/",
-   "resumo": "Hoje é o último dia deste ano de funcionamento das agências bancárias. Amanhã, 31, como é tradição, os bancos não funcionam. Diante disso, quem possui débitos…",
-   "data": "2026-12-30T11:25:56.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Três Passos: Inscrições para suplentes do Conselho Tutelar seguem até 31 de dezembro",
    "link": "https://radioaltouruguai.com.br/tres-passos-inscricoes-para-suplentes-do-conselho-tutelar-seguem-ate-31-de-dezembro/",
    "resumo": "Foram prorrogadas até amanhã, dia 31 de dezembro, as inscrições para suplentes do Conselho Tutelar de Três Passos. A informação é do Conselho Municipal dos…",
    "data": "2026-12-30T11:20:17.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Panambi sofre com alagamentos em razão de forte chuva",
-   "link": "https://radioprogresso.com.br/panambi-sofre-com-alagamentos-em-razao-de-forte-chuva/",
-   "resumo": "A instabilidade climática do final da tarde de ontem, 29, causou queda de árvores na BR 285, nas proximidades de Bozano, em direção a Panambi; também na ERS…",
-   "data": "2026-12-30T10:54:07.000Z"
   },
   {
    "fonte": "noroeste-santa-rosa",
@@ -422,13 +534,6 @@
    "data": "2026-12-30T10:00:00.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Brigada Militar recupera caminhonete e apreende 8 pistolas na ERS-168, em Roque Gonzales",
-   "link": "https://radioprogresso.com.br/brigada-militar-recupera-caminhonete-e-apreende-8-pistolas-na-ers-168-em-roque-gonzales/",
-   "resumo": "A Brigada Militar recuperou uma caminhonete com registro de furto e apreendeu oito pistolas na noite de ontem, na ERS-168, em Roque Gonzales. A ação foi…",
-   "data": "2026-12-30T09:57:40.000Z"
-  },
-  {
    "fonte": "noroeste-santa-rosa",
    "titulo": "Brigada Militar recebe 26 novos soldados para reforçar o policiamento na região Noroeste",
    "link": "https://jornalnoroeste.com.br/noroestefm/noticia/seguranca/brigada-militar-recebe-26-novos-soldados-para-reforcar-o-policiamento-na-regiao-noroeste",
@@ -455,13 +560,6 @@
    "link": "https://jornalnoroeste.com.br/noticia/economia-negocios/desemprego-fica-em-5-no-trimestre-encerrado-em-novembro-aponta-ibge",
    "resumo": "Segundo dados da PNAD Contínua, o Brasil registrou 103,8 milhões de pessoas ocupadas no trimestre encerrado em novembro, com rendimento médio mensal de R$…",
    "data": "2026-12-30T09:08:44.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Instabilidade climática volta a causar problemas na área da Ceriluz",
-   "link": "https://radioprogresso.com.br/instabilidade-climatica-volta-a-causar-problemas-na-area-da-ceriluz/",
-   "resumo": "Equipes da Ceriluz trabalharam até a madrugada de hoje para resolver a falta de energia elétrica causada pelos fortes ventos e chuva do final da tarde de…",
-   "data": "2026-12-30T09:03:37.000Z"
   },
   {
    "fonte": "noroeste-santa-rosa",
@@ -497,34 +595,6 @@
    "link": "https://rduirapuru.com.br/buscando-desafogar-o-sistema-detentos-do-presidio-regional-serao-os-primeiros-transferidos-para-a-nova-cadeia/",
    "resumo": "A transferência de presos para a nova Cadeia Pública de Passo Fundo (CPPF) deverá começar no início de 2027. A movimentação será realizada de forma gradual…",
    "data": "2026-12-30T09:00:00.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Prefeitura prepara novo edital para área da antiga Manitowoc; publicação deve ocorrer na primeira quinzena de janeiro",
-   "link": "https://rduirapuru.com.br/prefeitura-prepara-novo-edital-para-area-da-antiga-manitowoc-publicacao-deve-ocorrer-na-primeira-quinzena-de-janeiro/",
-   "resumo": "A destinação da antiga área industrial da Manitowoc, em Passo Fundo, está próxima de uma nova etapa. Após a Câmara de Vereadores aprovar mudanças nas regras de…",
-   "data": "2026-12-30T07:29:00.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Campanha de Natal do Bella Città entra na reta final com sorteio de carro zero quilômetro e vales-compras",
-   "link": "https://rduirapuru.com.br/campanha-de-natal-do-bella-citta-entra-na-reta-final-com-sorteio-de-carro-zero-quilometro-e-vales-compras/",
-   "resumo": "A campanha de Natal do Bella Città Shopping Center, em Passo Fundo, está chegando à reta final. Os clientes têm até o dia 4 de janeiro de 2027, às 22h, para…",
-   "data": "2026-12-30T07:22:00.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Passo Fundo já acumula 2.358 milímetros de chuva em 2026 e vive semana de rio atmosférico",
-   "link": "https://rduirapuru.com.br/passo-fundo-ja-acumula-2-358-milimetros-de-chuva-em-2026-e-vive-semana-de-rio-atmosferico/",
-   "resumo": "Passo Fundo está chegando ao fim de 2026 com um volume expressivo de chuva acumulada. Até o dia 29 de dezembro, foram registrados 2.358 milímetros de…",
-   "data": "2026-12-30T07:09:00.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Secretaria de Saúde confirma quatro casos suspeitos de Mpox em Passo Fundo; pacientes estão em isolamento domiciliar",
-   "link": "https://rduirapuru.com.br/secretaria-de-saude-confirma-quatro-casos-suspeitos-de-mpox-em-passo-fundo-pacientes-estao-em-isolamento-domiciliar/",
-   "resumo": "A Secretaria Municipal de Saúde de Passo Fundo confirmou a notificação de quatro casos suspeitos de Mpox no município. A doença, também conhecida como varíola…",
-   "data": "2026-12-30T07:00:00.000Z"
   },
   {
    "fonte": "grupo-reporter",
