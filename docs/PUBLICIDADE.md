@@ -30,14 +30,11 @@
 ## Como o site escolhe
 - `regioes` vazio (`[]`): todas as páginas, inclusive a inicial. Com regiões, só nas páginas delas. Os códigos estão em `scripts/config.mjs`.
 - Vários anúncios no mesmo espaço se revezam por visita; `peso` 2 aparece o dobro de `peso` 1.
-- O mesmo anúncio não se repete na página. Sem anúncio válido, aparece o convite "Sua marca aqui".
-- Os links saem com `rel="sponsored"`, como o Google exige para links pagos. Não retire.
+- O mesmo anúncio não se repete na página. Sem anúncio válido, aparece o convite "Espaço para anúncios".
+- Os links saem com `rel="sponsored"`, que identifica links pagos. Não retire.
 
 ## Regras comerciais
 - Receba por período (semana ou mês), antes da publicação, com proposta aceita por escrito e nota fiscal quando aplicável.
 - Limite de 3 anunciantes por espaço e região, para o revezamento não diluir a entrega.
 - Só informe números de audiência que possam ser comprovados.
 - O que é aceito ou recusado está em https://radionoroestefm.com.br/anuncie/.
-
-## Redes de anúncios (Google AdSense)
-Sites formados só por manchetes de terceiros costumam ser recusados por falta de conteúdo próprio. Antes de pedir, publique matérias originais com regularidade. Se aprovado, será preciso criar `ads.txt`, pedir consentimento de cookies e atualizar as páginas de privacidade e de cookies.

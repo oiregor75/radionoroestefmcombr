@@ -46,7 +46,7 @@ const cartao = (n, h = "h3") => { const f = fonteDe[n.fonte]; return `<article c
 <${h}><a href="${e(n.link)}" target="_blank" rel="noopener">${e(n.titulo)}</a></${h}>
 ${n.resumo ? `<p>${e(n.resumo)}</p>` : ""}<span class="news-link">Leia em ${e(f.nome)} ↗</span>
 </article>`; };
-const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Sua marca aqui</strong><span>Anuncie para o público do Noroeste. Conheça os formatos.</span></a></aside>`;
+const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Espaço para anúncios</strong><span>Anuncie aqui</span></a></aside>`;
 const menuRegioes = atual => `<nav class="regions" aria-label="Regiões"><a href="/"${atual === "" ? ' aria-current="page"' : ""}>Todas</a>${REGIOES.map(r => `<a href="/${r.id}/"${atual === r.id ? ' aria-current="page"' : ""}>${e(r.nome)}</a>`).join("")}</nav>`;
 const busca = `<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar manchetes por palavra ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>`;
 

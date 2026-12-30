@@ -19,14 +19,14 @@ export const anuncie = s => `
 export const privacidade = s => `${data}
 <h2>1. Dados que tratamos</h2><p>O portal não tem cadastro, comentários nem formulários e não usa ferramentas de medição de audiência. Quando você nos escreve, tratamos seu e-mail e o conteúdo da mensagem apenas para responder.</p>
 <h2>2. Hospedagem</h2><p>O site é hospedado no GitHub Pages, que pode registrar dados técnicos de acesso, como o endereço IP, para segurança e funcionamento do serviço, conforme a política de privacidade do GitHub.</p>
-<h2>3. Publicidade</h2><p>Os anúncios são imagens e textos publicados pelo próprio portal. Eles não rastreiam o visitante. Se passarmos a usar redes de anúncios, esta política será atualizada antes, com os controles de consentimento necessários.</p>
+<h2>3. Publicidade</h2><p>Os anúncios são imagens e textos publicados pelo próprio portal. Eles não rastreiam o visitante.</p>
 <h2>4. Links externos</h2><p>Ao clicar em uma manchete ou anúncio, você passa a navegar em outro site, sujeito às regras dele.</p>
 <h2>5. Seus direitos</h2><p>A Lei nº 13.709/2018 (LGPD) garante, entre outros, os direitos de confirmação, acesso, correção e eliminação de dados. Para exercê-los, escreva para ${mail(s)}.</p>`;
 
 export const cookies = s => `${data}
 <p>O portal não instala cookies próprios, nem de publicidade, nem de rastreamento.</p>
 <h2>Sites de terceiros</h2><p>Os sites dos veículos e anunciantes podem usar cookies quando você os visita, conforme as políticas de cada um.</p>
-<h2>Mudanças</h2><p>Se o portal passar a usar cookies de medição ou de publicidade, esta página será atualizada e o consentimento será solicitado quando a lei exigir.</p>
+<h2>Mudanças</h2><p>Se o portal passar a usar cookies, esta página será atualizada e o consentimento será solicitado quando a lei exigir.</p>
 <p>Dúvidas: ${mail(s)}.</p>`;
 
 export const termos = s => `${data}
