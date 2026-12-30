@@ -1,5 +1,6 @@
 // Busca os feeds e gera o site estático. Uso: node scripts/build.mjs [--offline]
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { SITE, REGIOES, FONTES, SO_LINK } from "./config.mjs";
 import { cortar, lerFeed, lerPagina, texto as corpoDe } from "./feeds.mjs";
 import { privacidade, cookies, termos, anuncie } from "./textos.mjs";
@@ -8,6 +9,9 @@ const raiz = new URL("../", import.meta.url);
 const ARQ = new URL("dados/noticias.json", raiz);
 const anterior = JSON.parse(await readFile(ARQ, "utf8").catch(() => '{"atualizado":"","noticias":[]}'));
 const agora = Date.now();
+// Versão no endereço do estilo e do script: evita que o navegador use uma cópia antiga com a página nova
+const versao = async arq => `/${arq}?v=${createHash("sha256").update((await readFile(new URL(arq, raiz), "utf8")).replace(/\r/g, "")).digest("hex").slice(0, 8)}`;
+const CSS = await versao("styles.css"), JS = await versao("app.js");
 const e = v => String(v ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 async function buscar(fonte) {
@@ -73,9 +77,9 @@ ${indexar ? `<link rel="canonical" href="${url}">` : '<meta name="robots" conten
 <meta property="og:image" content="${SITE.url}/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="${CSS}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
-<script src="/app.js" defer></script>
+<script src="${JS}" defer></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
