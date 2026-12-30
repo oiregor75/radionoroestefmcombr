@@ -1,0 +1,45 @@
+name: Conferir site
+
+# Conferência única em 02/01/2027, com aviso por issue (o GitHub manda o e-mail).
+# Há três horários porque o GitHub pode pular algum; só o primeiro que rodar avisa.
+on:
+  schedule:
+    - cron: "7 12 2 1 *" # 9h07 em Brasília
+    - cron: "37 13 2 1 *"
+    - cron: "7 16 2 1 *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/conferencia.yml", ".github/scripts/conferir.mjs"]
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+concurrency:
+  group: conferencia
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Conferir e avisar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          TITULO="Teste da conferência do site"
+          if [ "$EVENTO" = "schedule" ]; then
+            if [ "$(date -u +%Y)" != "2027" ]; then echo "Fora do ano previsto"; exit 0; fi
+            TITULO="Conferência do site: 02/01/2027"
+            JA=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --limit 100 --json title --jq '.[].title')
+            if grep -Fxq "$TITULO" <<< "$JA"; then echo "Aviso já enviado"; exit 0; fi
+          fi
+          node .github/scripts/conferir.mjs "$RUNNER_TEMP/conferencia.md"
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$TITULO" --body-file "$RUNNER_TEMP/conferencia.md" --assignee "$GITHUB_REPOSITORY_OWNER"
