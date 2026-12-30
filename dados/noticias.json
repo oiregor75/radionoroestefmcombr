@@ -1,6 +1,34 @@
 {
- "atualizado": "2026-12-30T19:57:48.413Z",
+ "atualizado": "2026-12-30T21:00:59.715Z",
  "noticias": [
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Miraguaí é atingido por temporal",
+   "link": "https://radioprogresso.com.br/miraguai-e-atingido-por-temporal/",
+   "resumo": "Um forte temporal atingiu Miraguaí na tarde desta quarta-feira (30), provocando diversos estragos no município. As primeiras informações apontam que várias…",
+   "data": "2026-12-30T20:44:59.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Temporal causa danos em diferentes pontos do município de Miraguaí",
+   "link": "https://radioaltouruguai.com.br/temporal-causa-danos-em-diferentes-pontos-do-municipio-de-miraguai/",
+   "resumo": "A Defesa Civil Estadual confirmou a ocorrência de vendaval no município de Miraguaí, na tarde desta quarta-feira (30). As ocorrências aconteceram por volta de…",
+   "data": "2026-12-30T20:19:35.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Eugênio de Castro tem destelhamentos e interrupção de via rural em razão de temporal",
+   "link": "https://radioprogresso.com.br/eugenio-de-castro-tem-destelhamentos-e-interrupcao-de-via-rural-em-razao-de-temporal/",
+   "resumo": "Temporal atingiu o município de Eugênio de Castro por volta das 14 horas e 30 minutos de hoje. Segundo o secretário de Administração, Adair dos Anjos, houve…",
+   "data": "2026-12-30T20:09:54.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Temporal causa destelhamentos e problemas na energia elétrica em Augusto Pestana",
+   "link": "https://radioprogresso.com.br/temporam-causa-destelhamentos-e-problemas-na-energia-eletrica-em-augusto-pestana/",
+   "resumo": "O centro da cidade de Augusto Pestana foi atingido por temporal na tarde de hoje. Conforme o responsável pela Defesa Civil, também secretário de Planejamento e…",
+   "data": "2026-12-30T20:06:17.000Z"
+  },
   {
    "fonte": "itaperuna-96",
    "titulo": "Ponte do Claudão ficará fechada para o Réveillon em Itaperuna",
@@ -275,20 +303,6 @@
    "data": "2026-12-30T14:19:33.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Corpo de goleiro do Santos é encontrado após acidente com lanchas em Búzios",
-   "link": "https://radioprogresso.com.br/corpo-de-goleiro-do-santos-e-encontrado-apos-acidente-com-lanchas-em-buzios/",
-   "resumo": "O corpo do goleiro Diógenes Vinicius dos Santos, do Santos, foi localizado na manhã desta quarta-feira (30), após buscas realizadas pelo Corpo de Bombeiros no…",
-   "data": "2026-12-30T14:14:46.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Unijuí reconhece resultado abaixo do esperado na Medicina e prepara mudanças para 2027",
-   "link": "https://radioprogresso.com.br/unijui-reconhece-resultado-abaixo-do-esperado-na-medicina-e-prepara-mudancas-para-2027/",
-   "resumo": "O resultado do curso de Medicina da Unijuí na avaliação do Ministério da Educação (MEC), que recebeu conceito 2, foi reconhecido pela Reitoria como um ponto de…",
-   "data": "2026-12-30T14:06:56.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Hospital de Tenente Portela abrirá inscrições para Residência de Enfermagem em Obstetrícia 2027",
    "link": "https://radioaltouruguai.com.br/hospital-de-tenente-portela-abrira-inscricoes-para-residencia-de-enfermagem-em-obstetricia-2027/",
@@ -336,13 +350,6 @@
    "link": "https://radioaltouruguai.com.br/tenente-portela-mulher-desaparecida-e-localizada-apos-buscas-em-linha-amorim/",
    "resumo": "Na manhã desta quarta-feira (30), por volta das 6h30, a equipe do Corpo de Bombeiros Voluntários de Tenente Portela foi acionada pela Brigada Militar para…",
    "data": "2026-12-30T13:30:18.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Homem é preso e mais de 4kg de maconha são apreendidos em Santo Ângelo",
-   "link": "https://radioprogresso.com.br/homem-e-preso-e-mais-de-4kg-de-maconha-sao-apreendidos-em-santo-angelo/",
-   "resumo": "A Brigada Militar prendeu um homem por tráfico de drogas no início da noite de ontem, 29, na Rua Antunes Ribas, em Santo Ângelo. Durante a ação, os policiais…",
-   "data": "2026-12-30T13:27:22.000Z"
   },
   {
    "fonte": "mais-fm",
