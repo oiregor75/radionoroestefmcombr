@@ -1,6 +1,111 @@
 {
- "atualizado": "2026-12-31T17:29:20.564Z",
+ "atualizado": "2026-12-31T22:50:19.807Z",
  "noticias": [
+  {
+   "fonte": "radio-progresso",
+   "titulo": "27ª Delegacia de Polícia Regional de São Luiz Gonzaga apresenta balanço das atividades operacionais do ano de 2026",
+   "link": "https://radioprogresso.com.br/27a-delegacia-de-policia-regional-de-sao-luiz-gonzaga-apresenta-balanco-das-atividades-operacionais-do-ano-de-2026/",
+   "resumo": "A 27ª Delegacia de Polícia Regional do Interior (DPRI), com sede em São Luiz Gonzaga, realizou uma análise das ações desempenhadas e dos resultados alcançados…",
+   "data": "2026-12-31T22:01:46.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Colisão entre automóvel e motocicleta é registrada nesta tarde, em Ijuí",
+   "link": "https://radioprogresso.com.br/colisao-entre-automovel-e-motocicleta-e-registrada-nesta-tarde-em-ijui/",
+   "resumo": "Um acidente de trânsito envolvendo uma motocicleta e um automóvel foi registrado por volta das 15h15 desta quinta-feira (31/12), na Avenida David José Martins…",
+   "data": "2026-12-31T21:23:44.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Defesa Civil confirma dois óbitos e 17 feridos por temporais no RS nesta semana",
+   "link": "https://radioprogresso.com.br/defesa-civil-confirma-dois-obitos-e-17-feridos-por-temporais-no-rs-nesta-semana/",
+   "resumo": "A Defesa Civil do Rio Grande do Sul divulgou, no final da tarde desta quinta-feira, 31, novo levantamento sobre danos causados por tenporais no Estado desde o…",
+   "data": "2026-12-31T21:10:39.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Saúde de Boa Vista do Cadeado alerta comunidade sobre aumento de casos Covid",
+   "link": "https://radioprogresso.com.br/saude-de-boa-vista-do-cadeado-alerta-comunidade-sobre-aumento-de-casos-covid/",
+   "resumo": "A secretaria de Saúde de Boa Vista do Cadeado alerta para o aumento de casos de Covid e procura por atendimento na Unidade Básica de Saúde. Conforme os dados…",
+   "data": "2026-12-31T20:33:55.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "BM resgata coruja-buraqueira e bacurau em Passo Fundo e Cruz Alta",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/brigada-militar-resgata-coruja-buraqueira-e-bacurau-em-passo-fundo-e-cruz-alta",
+   "resumo": "O encaminhamento dos animais para atendimento veterinário especializado permite a avaliação das condições de saúde e os cuidados necessários para a recuperação…",
+   "data": "2026-12-31T20:30:00.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Secretaria de Desenvolvimento Rural de Ijuí atua para resolver problemas causados pelas chuvas.",
+   "link": "https://radioprogresso.com.br/secretaria-de-desenvolvimento-rural-de-ijui-atua-para-resolver-problemas-causados-pelas-chuvas/",
+   "resumo": "Com as constantes chuvas, a secretaria de Desenvolvimento Rural de Ijuí registra dois atolares em estradas rurais. Um deles é na comunidade de Esquina…",
+   "data": "2026-12-31T19:25:45.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "FGF divulga a tabela de jogos da Série A 2026; EC Passo Fundo estreia em casa num domingo",
+   "link": "https://rduirapuru.com.br/fgf-divulga-a-tabela-de-jogos-da-serie-a-2026-ec-passo-fundo-estreia-em-casa-num-domingo/",
+   "resumo": "Restando pouco mais de uma semana para início da Série A, a Federação Gaúcha de Futebol (FGF) divulgou a tabela detalhada dos jogos válidos pela fase…",
+   "data": "2026-12-31T19:23:18.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Ações da Polícia Penal na Operação Verão Total 26/27 movimentam quase mil detentos",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/acoes-da-policia-penal-na-operacao-verao-total-26-27-movimentam-quase-mil-detentos",
+   "resumo": "Fiscalizações de prisões domiciliares também foram intensificadas em cinco municípios do Litoral Norte.",
+   "data": "2026-12-31T19:15:00.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Prefeitura de Sede Nova alerta sobre proibição de fogos de artifício com estampido",
+   "link": "https://radioaltouruguai.com.br/prefeitura-de-sede-nova-alerta-sobre-proibicao-de-fogos-de-artificio-com-estampido/",
+   "resumo": "Com a chegada das festividades de Ano-Novo, a Administração Municipal de Sede Nova reforça à população a importância do cumprimento da Lei Estadual nº…",
+   "data": "2026-12-31T18:37:18.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Vereadores de Humaitá indicam investimentos em asfaltamento e melhorias nas estradas do interior",
+   "link": "https://radioaltouruguai.com.br/vereadores-de-humaita-indicam-investimentos-em-asfaltamento-e-melhorias-nas-estradas-do-interior/",
+   "resumo": "Com atenção às necessidades da comunidade, o presidente da Câmara Municipal de Vereadores de Humaitá, Jorge Luis de Lima (Jorginho), juntamente com os…",
+   "data": "2026-12-31T18:31:25.000Z"
+  },
+  {
+   "fonte": "grupo-reporter",
+   "titulo": "FGF divulga tabela detalhada das seis rodadas iniciais do Gauchão 2027",
+   "link": "https://gruporeporter.com.br/fgf-divulga-tabela-detalhada-das-seis-rodadas-iniciais-do-gauchao-2027/",
+   "resumo": "A Federação Gaúcha de Futebol (FGF) divulgou nesta quinta-feira, dia 31, a tabela detalhada das seis rodadas da primeira fase do Campeonato Gaúcho de 2027. A…",
+   "data": "2026-12-31T18:30:35.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Novos negócios e oportunidades são impulsionados pelo Turismo Rural na região",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/novos-negocios-e-oportunidades-sao-impulsionados-pelo-turismo-rural-em-santa-rosa",
+   "resumo": "Por meio de ações como ligadas a financiamento, à qualificação de empreendedores e à estruturação de roteiros potencialidades do interior do município foram…",
+   "data": "2026-12-31T18:30:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Período de viagens e El Niño exigem cuidado extra no combate à dengue",
+   "link": "https://jornalnoroeste.com.br/noticia/saude/periodo-de-viagens-e-el-nino-exigem-cuidado-extra-no-combate-a-dengue",
+   "resumo": "Foco de mosquito em uma casa pode levar a doença para a rua inteira",
+   "data": "2026-12-31T18:30:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Gabaritos da reaplicação do Enem estão disponíveis",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/gabaritos-da-reaplicacao-do-enem-estao-disponiveis",
+   "resumo": "Inep também divulgou caderno de questões do exame",
+   "data": "2026-12-31T18:00:00.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Executivo de Ijuí convoca candidatos para início do trabalho social referente ao empreendimento residencial Luiz Fogliatto",
+   "link": "https://radioprogresso.com.br/executivo-de-ijui-convoca-candidatos-para-inicio-do-trabalho-social-referente-ao-empreendimento-residencial-luiz-fogliatto/",
+   "resumo": "A secretaria de Habitação de Ijuí publicou a convocação de 142 candidatos titulares selecionados para o início do Trabalho Social – Fase Pré-Ocupação…",
+   "data": "2026-12-31T17:46:53.000Z"
+  },
   {
    "fonte": "noroeste-santa-rosa",
    "titulo": "Jovem atleta celebra conquistas de 2026, como a convocação para a Seleção Brasileira de Atletismo",
@@ -317,41 +422,6 @@
    "data": "2026-12-31T09:12:00.000Z"
   },
   {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Agências bancárias não terão atendimento presencial nesta quinta e sexta-feira",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/economia-negocios/agencias-bancarias-nao-terao-atendimento-presencial-nesta-quinta-e-sexta-feira",
-   "resumo": "Expediente será suspenso nos dias 31 de dezembro e 1º de janeiro. Atendimento presencial será retomado na segunda-feira (4).",
-   "data": "2026-12-31T09:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Prefeitura de Alecrim abre inscrições para concurso público com cinco cargos",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/regiao/prefeitura-de-alecrim-abre-inscricoes-para-concurso-publico-com-cinco-cargos",
-   "resumo": "Edital prevê oportunidades para profissionais de diferentes áreas, com jornadas de 20 a 42 horas e 30 minutos semanais. Inscrições seguem até 26 de janeiro de…",
-   "data": "2026-12-31T09:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Carteiras permanentes para a 27ª Taça Noroeste/Ketten Bebidas estão à venda por R$ 50",
-   "link": "https://jornalnoroeste.com.br/guairafm/noticia/esporte/carteiras-permanentes-para-a-taca-noroeste-estao-a-venda-por-r-50",
-   "resumo": "Passaporte garante acesso às sete noites de competição, entre 4 e 15 de janeiro, e participação no sorteio de um barril de chopp e um kit churrasco.",
-   "data": "2026-12-31T09:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Santa Rosa anuncia obras de calçamento no KM 5 e pavimentação asfáltica na Balneária",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/geral/santa-rosa-anuncia-obras-de-calcamento-no-km-5-e-pavimentacao-asfaltica-na-balnearia",
-   "resumo": "Investimentos somam mais de R$ 530 mil, provenientes de emendas do deputado federal Osmar Terra. Obras contemplam as ruas Raul Gomes de Medeiros e Eça de…",
-   "data": "2026-12-31T09:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Santa Rosa Futsal confirma renovações de Viana e Rômulo e promove jovem goleiro para 2027",
-   "link": "https://jornalnoroeste.com.br/guairafm/noticia/esporte/santa-rosa-futsal-confirma-renovacoes-de-viana-e-romulo-e-promove-jovem-goleiro-para-2027",
-   "resumo": "Clube anunciou a permanência de dois jogadores do elenco e a promoção de Gustavo Levandowski à equipe profissional para a próxima temporada.",
-   "data": "2026-12-31T09:00:00.000Z"
-  },
-  {
    "fonte": "radio-mundial",
    "titulo": "Moradora de Catuípe morre após árvore cair sobre carro durante temporal em Erechim",
    "link": "https://mundial.fm.br/moradora-de-catuipe-morre-apos-arvore-cair-sobre-carro-durante-temporal-em-erechim/",
@@ -429,27 +499,6 @@
    "data": "2026-12-30T22:16:27.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Prefeitura de Ijuí implantará turno único",
-   "link": "https://radioprogresso.com.br/prefeitura-de-ijui-implantara-turno-unico/",
-   "resumo": "A prefeitura de Ijuí vai implantar turno único de atendimento da próxima segunda-feira, 4 de janeiro, até 9 de fevereiro de 2027. Durante esse período, o…",
-   "data": "2026-12-30T22:09:33.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Mulher morre após árvore cair sobre veículo durante temporal na RS-331",
-   "link": "https://radioprogresso.com.br/34motorista-morre-apos-arvore-cair-sobre-veiculo-durante-temporal-na-rs-331/",
-   "resumo": "Uma ocorrência provocada pela queda de árvores durante uma tempestade terminou em tragédia na RS-331, entre os municípios de Erechim e Gaurama, noRS. Um Jeep…",
-   "data": "2026-12-30T21:34:40.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Cruz Alta tem vários imóveis danificados por novo temporal",
-   "link": "https://radioprogresso.com.br/cruz-alta-tem-varios-imoveis-danificados-por-novo-temporal/",
-   "resumo": "Na cidade de Cruz Alta, houve destelhamento de várias casas e prédios, além de queda de árvores e galhos, devido o temporal da tarde desta quarta-feira, 30…",
-   "data": "2026-12-30T21:29:33.000Z"
-  },
-  {
    "fonte": "itaperuna-96",
    "titulo": "INMET prorroga alerta vermelho de onda de calor para Itaperuna e região até sábado",
    "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5735;inmet-prorroga-alerta-vermelho-de-onda-de-calor-para-itaperuna-e-regiao-ate-sabado.html",
@@ -471,32 +520,11 @@
    "data": "2026-12-30T21:16:00.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Miraguaí é atingido por temporal",
-   "link": "https://radioprogresso.com.br/miraguai-e-atingido-por-temporal/",
-   "resumo": "Um forte temporal atingiu Miraguaí na tarde desta quarta-feira (30), provocando diversos estragos no município. As primeiras informações apontam que várias…",
-   "data": "2026-12-30T20:44:59.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Temporal causa danos em diferentes pontos do município de Miraguaí",
    "link": "https://radioaltouruguai.com.br/temporal-causa-danos-em-diferentes-pontos-do-municipio-de-miraguai/",
    "resumo": "A Defesa Civil Estadual confirmou a ocorrência de vendaval no município de Miraguaí, na tarde desta quarta-feira (30). As ocorrências aconteceram por volta de…",
    "data": "2026-12-30T20:19:35.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Eugênio de Castro tem destelhamentos e interrupção de via rural em razão de temporal",
-   "link": "https://radioprogresso.com.br/eugenio-de-castro-tem-destelhamentos-e-interrupcao-de-via-rural-em-razao-de-temporal/",
-   "resumo": "Temporal atingiu o município de Eugênio de Castro por volta das 14 horas e 30 minutos de hoje. Segundo o secretário de Administração, Adair dos Anjos, houve…",
-   "data": "2026-12-30T20:09:54.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Temporal causa destelhamentos e problemas na energia elétrica em Augusto Pestana",
-   "link": "https://radioprogresso.com.br/temporam-causa-destelhamentos-e-problemas-na-energia-eletrica-em-augusto-pestana/",
-   "resumo": "O centro da cidade de Augusto Pestana foi atingido por temporal na tarde de hoje. Conforme o responsável pela Defesa Civil, também secretário de Planejamento e…",
-   "data": "2026-12-30T20:06:17.000Z"
   },
   {
    "fonte": "itaperuna-96",
@@ -562,13 +590,6 @@
    "data": "2026-12-30T18:42:51.000Z"
   },
   {
-   "fonte": "uirapuru",
-   "titulo": "Queda de árvores deixa em meia pista a RSC-153 entre Passo Fundo e Ernestina",
-   "link": "https://rduirapuru.com.br/queda-de-arvores-deixa-em-meia-pista-a-rsc-153-entre-passo-fundo-e-ernestina/",
-   "resumo": "A queda de pelo menos três árvores de grande porte provocou o bloqueio total da RSC-153, no trecho entre Passo Fundo e Ernestina, na tarde desta quarta-feira…",
-   "data": "2026-12-30T18:42:21.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Moraes diz que Lei da Dosimetria não se aplica a Bolsonaro e mantém pena de 27 anos e três meses por trama golpista",
    "link": "https://radioaltouruguai.com.br/moraes-diz-que-lei-da-dosimetria-nao-se-aplica-a-bolsonaro-e-mantem-pena-de-27-anos-e-tres-meses-por-trama-golpista/",
@@ -632,25 +653,11 @@
    "data": "2026-12-30T13:37:08.000Z"
   },
   {
-   "fonte": "alto-uruguai",
-   "titulo": "Desemprego no Brasil cai para 5%, menor taxa desde 2012",
-   "link": "https://radioaltouruguai.com.br/desemprego-no-brasil-cai-para-5-menor-taxa-desde-2012/",
-   "resumo": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.)…",
-   "data": "2026-12-30T13:36:03.000Z"
-  },
-  {
    "fonte": "mais-fm",
    "titulo": "Licença-paternidade vai dobrar em 2027 e passará de 5 para 10 dias",
    "link": "https://maisfm.net/2026/12/30/licenca-paternidade-vai-dobrar-em-2027-e-passara-de-5-para-10-dias/",
    "resumo": "Quem se tornar pai a partir de 1 de janeiro de 2027 terá mais tempo em casa nos primeiros dias do filho. A licença-paternidade vai dobrar, passando dos atuais…",
    "data": "2026-12-30T13:33:56.000Z"
-  },
-  {
-   "fonte": "alto-uruguai",
-   "titulo": "Tenente Portela: Mulher desaparecida é localizada após buscas em Linha Amorim",
-   "link": "https://radioaltouruguai.com.br/tenente-portela-mulher-desaparecida-e-localizada-apos-buscas-em-linha-amorim/",
-   "resumo": "Na manhã desta quarta-feira (30), por volta das 6h30, a equipe do Corpo de Bombeiros Voluntários de Tenente Portela foi acionada pela Brigada Militar para…",
-   "data": "2026-12-30T13:30:18.000Z"
   },
   {
    "fonte": "mais-fm",
@@ -1071,13 +1078,6 @@
    "link": "https://gruporeporter.com.br/sao-luiz-vence-a-chapecoense-em-jogo-treino/",
    "resumo": "O São Luiz enfrentou a Chapecoense em um jogo-treino realizado na tarde deste sábado (19), na Arena Condá, em Chapecó. A atividade fez parte da preparação da…",
    "data": "2026-12-19T17:59:31.000Z"
-  },
-  {
-   "fonte": "grupo-reporter",
-   "titulo": "Localizado corpo de jovem desaparecido no Rio Potiribu",
-   "link": "https://gruporeporter.com.br/localizado-corpo-de-jovem-desaparecido-no-rio-potiribu/",
-   "resumo": "Foi localizado na manhã deste sábado, 19, o corpo de Matheus Aguiar, de 17 anos, que estava desaparecido no Rio Potiribu. A informação foi confirmada pelo…",
-   "data": "2026-12-19T14:35:10.000Z"
   },
   {
    "fonte": "clube-92",
