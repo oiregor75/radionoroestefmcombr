@@ -1,6 +1,83 @@
 {
- "atualizado": "2026-12-31T01:40:47.559Z",
+ "atualizado": "2026-12-31T09:18:25.548Z",
  "noticias": [
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Agências bancárias não terão atendimento presencial nesta quinta e sexta-feira",
+   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/economia-negocios/agencias-bancarias-nao-terao-atendimento-presencial-nesta-quinta-e-sexta-feira",
+   "resumo": "Expediente será suspenso nos dias 31 de dezembro e 1º de janeiro. Atendimento presencial será retomado na segunda-feira (4).",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Prefeitura de Alecrim abre inscrições para concurso público com cinco cargos",
+   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/regiao/prefeitura-de-alecrim-abre-inscricoes-para-concurso-publico-com-cinco-cargos",
+   "resumo": "Edital prevê oportunidades para profissionais de diferentes áreas, com jornadas de 20 a 42 horas e 30 minutos semanais. Inscrições seguem até 26 de janeiro de…",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Carteiras permanentes para a 27ª Taça Noroeste/Ketten Bebidas estão à venda por R$ 50",
+   "link": "https://jornalnoroeste.com.br/guairafm/noticia/esporte/carteiras-permanentes-para-a-taca-noroeste-estao-a-venda-por-r-50",
+   "resumo": "Passaporte garante acesso às sete noites de competição, entre 4 e 15 de janeiro, e participação no sorteio de um barril de chopp e um kit churrasco.",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Santa Rosa anuncia obras de calçamento no KM 5 e pavimentação asfáltica na Balneária",
+   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/geral/santa-rosa-anuncia-obras-de-calcamento-no-km-5-e-pavimentacao-asfaltica-na-balnearia",
+   "resumo": "Investimentos somam mais de R$ 530 mil, provenientes de emendas do deputado federal Osmar Terra. Obras contemplam as ruas Raul Gomes de Medeiros e Eça de…",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Santa Rosa Futsal confirma renovações de Viana e Rômulo e promove jovem goleiro para 2027",
+   "link": "https://jornalnoroeste.com.br/guairafm/noticia/esporte/santa-rosa-futsal-confirma-renovacoes-de-viana-e-romulo-e-promove-jovem-goleiro-para-2027",
+   "resumo": "Clube anunciou a permanência de dois jogadores do elenco e a promoção de Gustavo Levandoski à equipe profissional para a próxima temporada.",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Balsas de Porto Vera Cruz e Porto Mauá terão horários especiais no Ano-Novo",
+   "link": "https://jornalnoroeste.com.br/guairafm/noticia/regiao/balsas-de-porto-vera-cruz-e-porto-maua-terao-horarios-especiais-no-ano-novo",
+   "resumo": "Travessias internacionais com a Argentina terão alterações no funcionamento nos dias 31 de dezembro e 1º de janeiro. Em Porto Vera Cruz, o serviço ficará…",
+   "data": "2026-12-31T09:00:00.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Moradora de Catuípe morre após árvore cair sobre carro durante temporal em Erechim",
+   "link": "https://mundial.fm.br/moradora-de-catuipe-morre-apos-arvore-cair-sobre-carro-durante-temporal-em-erechim/",
+   "resumo": "Um grave acidente registrado na tarde desta quarta-feira (30) resultou na morte de Silvana Taís Bester Karrei, de 38 anos, na ERS-331, entre Erechim e Gaurama…",
+   "data": "2026-12-31T07:50:15.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "São Luiz perde para o Ypiranga no último amistoso antes da estreia no Gauchão 2027",
+   "link": "https://mundial.fm.br/sao-luiz-perde-para-o-ypiranga-no-ultimo-amistoso-antes-da-estreia-no-gauchao-2027/",
+   "resumo": "O São Luiz encerrou sua preparação para o Campeonato Gaúcho de 2027 com um resultado negativo. Na noite desta quarta-feira (30), o time de Ijuí enfrentou o…",
+   "data": "2026-12-31T07:30:10.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Prefeitura de Ijuí decreta turno único",
+   "link": "https://mundial.fm.br/prefeitura-de-ijui-decreta-turno-unico/",
+   "resumo": "A Prefeitura de Ijuí informa que, conforme o Decreto Executivo nº 9.858, de 29 de dezembro de 2026, será adotado turno único nas repartições públicas…",
+   "data": "2026-12-31T07:13:42.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Bozano recebe primeira edição da Corrida de Cross Country da Granja e Cantina Vieira",
+   "link": "https://mundial.fm.br/bozano-recebe-primeira-edicao-da-corrida-de-cross-country-da-granja-e-cantina-vieira/",
+   "resumo": "O município de Bozano será palco, no dia 10 de janeiro de 2027, da primeira edição da Corrida de Cross Country da Granja e Cantina Vieira. O evento será…",
+   "data": "2026-12-31T07:00:43.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Solidariedade: Unimed Noroeste/RS destina materiais escolares ao Lar Bom Abrigo de Ijuí",
+   "link": "https://mundial.fm.br/solidariedade-unimed-noroeste-rs-destina-materiais-escolares-ao-lar-bom-abrigo-de-ijui/",
+   "resumo": "Uma ação de solidariedade e compromisso social vai contribuir para o início do próximo ano letivo de crianças e adolescentes acolhidos pelo Lar Bom Abrigo, em…",
+   "data": "2026-12-31T07:00:31.000Z"
+  },
   {
    "fonte": "grupo-reporter",
    "titulo": "São Luiz perde para o Ypiranga no último amistoso da pré-temporada",
@@ -492,13 +569,6 @@
    "data": "2026-12-30T12:00:34.000Z"
   },
   {
-   "fonte": "radio-mundial",
-   "titulo": "Ijuí arrecadou R$ 8,82 milhões com o IPVA 2027 até o momento",
-   "link": "https://mundial.fm.br/ijui-arrecadou-r-882-milhoes-com-o-ipva-2027-ate-o-momento/",
-   "resumo": "O município de Ijuí já contabiliza R$ 8,82 milhões em receitas provenientes do IPVA 2027. Até o momento, 5.096 proprietários quitaram o imposto, de um total…",
-   "data": "2026-12-30T12:00:06.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Gestante de Sede Nova confirma consulta especializada para o dia 05 de janeiro, em Porto Alegre",
    "link": "https://radioaltouruguai.com.br/gestante-de-sede-nova-confirma-consulta-especializada-para-o-dia-05-de-janeiro-em-porto-alegre/",
@@ -569,53 +639,11 @@
    "data": "2026-12-30T10:00:35.000Z"
   },
   {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Santa Rosa autoriza investimento de R$ 1,86 milhão para pavimentação de rua que ligará Distrito Industrial à BR-472",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/geral/santa-rosa-autoriza-investimento-de-r-1-86-milhao-para-pavimentacao-de-rua-que-ligara-distrito-industrial-a-br-472",
-   "resumo": "Ordem de início foi assinada pelo prefeito em exercício, Jocemar Ademir Gerhrahdt, o Kuique. Obra na rua Benvindo Rota Giordani também fará a ligação com o…",
-   "data": "2026-12-30T10:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Brigada Militar recebe 26 novos soldados para reforçar o policiamento na região Noroeste",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/seguranca/brigada-militar-recebe-26-novos-soldados-para-reforcar-o-policiamento-na-regiao-noroeste",
-   "resumo": "Militares passam a integrar o efetivo do Comando Regional de Polícia Militar Fronteira Noroeste e serão distribuídos entre os municípios da área de abrangência.",
-   "data": "2026-12-30T09:55:00.000Z"
-  },
-  {
    "fonte": "sao-luiz",
    "titulo": "Quarta-feira tem previsão de chuva intensa na região",
    "link": "https://radiosaoluiz.com/2026/12/30/quarta-feira-tem-previsao-de-chuva-intensa-na-regiao/",
    "resumo": "Nesta quarta-feira, 30 de dezembro, a previsão é de mais instabilidade e chuva forte em São Luiz Gonzaga e nas Missões. Existe risco de tempo severo, com…",
    "data": "2026-12-30T09:42:06.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "IGP-M fecha 2026 com alta de 6,73%; entenda o impacto nos aluguéis",
-   "link": "https://jornalnoroeste.com.br/noticia/economia-negocios/igp-m-fecha-2026-com-alta-de-6-73-entenda-o-impacto-nos-alugueis",
-   "resumo": "Indicador da FGV avançou 0,43% em dezembro, com os preços no atacado representando a principal pressão ao longo do ano. O reajuste dos aluguéis depende do…",
-   "data": "2026-12-30T09:12:18.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Desemprego fica em 5% no trimestre encerrado em novembro, aponta IBGE",
-   "link": "https://jornalnoroeste.com.br/noticia/economia-negocios/desemprego-fica-em-5-no-trimestre-encerrado-em-novembro-aponta-ibge",
-   "resumo": "Segundo dados da PNAD Contínua, o Brasil registrou 103,8 milhões de pessoas ocupadas no trimestre encerrado em novembro, com rendimento médio mensal de R$…",
-   "data": "2026-12-30T09:08:44.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Alcolumbre reajusta auxílio-moradia de senadores em cerca de 90% e aumenta cota parlamentar",
-   "link": "https://jornalnoroeste.com.br/noticia/politica/alcolumbre-reajusta-auxilio-moradia-de-senadores-em-cerca-de-90-e-aumenta-cota-parlamentar",
-   "resumo": "Auxílio-moradia deverá passar de R$ 5,5 mil para cerca de R$ 10,4 mil mensais, enquanto a cota parlamentar terá reajuste estimado em 7,35%, com valores entre…",
-   "data": "2026-12-30T09:00:50.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Prefeitura de Tucunduva anula concurso público e anuncia devolução das taxas de inscrição",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/regiao/prefeitura-de-tucunduva-anula-concurso-publico-e-anuncia-devolucao-das-taxas-de-inscricao",
-   "resumo": "Candidatos poderão solicitar a restituição integral dos valores pagos, corrigidos pelo IPCA-E. O prazo é de 90 dias, contados a partir da publicação do decreto…",
-   "data": "2026-12-30T09:00:00.000Z"
   },
   {
    "fonte": "uirapuru",
