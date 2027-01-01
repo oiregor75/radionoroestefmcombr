@@ -1,6 +1,153 @@
 {
- "atualizado": "2026-12-31T22:50:19.807Z",
+ "atualizado": "2027-01-01T12:40:26.089Z",
  "noticias": [
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Acidente deixa dois mortos e outros dois feridos na ERS-207 em Crissiumal",
+   "link": "https://radioaltouruguai.com.br/acidente-deixa-dois-mortos-e-outros-dois-feridos-na-ers-207-em-crissiumal/",
+   "resumo": "Um acidente de trânsito deixou duas pessoas mortas e outras duas feridas na manhã desta sexta-feira (1⁰) na ERS-207, em Crissiumal. De acordo com o Comando…",
+   "data": "2027-01-01T12:19:08.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
+   "link": "https://rduirapuru.com.br/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao/",
+   "resumo": "O sorteio da Mega-Sena da Virada será realizado nesta sexta-feira (1º), às 11h, no Espaço da Sorte, em São Paulo. A transmissão ao vivo poderá ser acompanhada…",
+   "data": "2027-01-01T12:07:23.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Consumo de etanol dispara quase 25% no Rio Grande do Sul, impulsionado por preços mais competitivos",
+   "link": "https://mundial.fm.br/consumo-de-etanol-dispara-quase-25-no-rio-grande-do-sul-impulsionado-por-precos-mais-competitivos/",
+   "resumo": "O bolso dos motoristas tem influenciado diretamente a escolha do combustível nos postos do Rio Grande do Sul. Entre janeiro e outubro de 2026, as vendas de…",
+   "data": "2027-01-01T12:00:47.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Homem é preso por violência doméstica e posse de arma de fogo no interior de Camargo",
+   "link": "https://rduirapuru.com.br/homem-e-preso-por-violencia-domestica-e-posse-de-arma-de-fogo-no-interior-de-camargo/",
+   "resumo": "Um homem de 19 anos foi preso pela Brigada Militar por violência doméstica e posse de arma de fogo na noite de quinta-feira (31), na Linha Tunas, interior de…",
+   "data": "2027-01-01T11:34:40.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Incêndio de grandes proporções atinge estabelecimento comercial e mobiliza bombeiros em Sananduva",
+   "link": "https://rduirapuru.com.br/incendio-de-grandes-proporcoes-atinge-estabelecimento-comercial-e-mobiliza-bombeiros-em-sananduva/",
+   "resumo": "Um incêndio de grandes proporções mobilizou os Bombeiros Voluntários na tarde de quarta-feira (30), no Centro de Sananduva, no Norte do Rio Grande do Sul. A…",
+   "data": "2027-01-01T11:07:56.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Veículo capota no trevo de Capo-Erê, na ERS 135, durante a madrugada",
+   "link": "https://rduirapuru.com.br/veiculo-capota-no-trevo-de-capo-ere-na-ers-135-durante-a-madrugada/",
+   "resumo": "Um acidente de trânsito foi registrado na madrugada desta sexta-feira, 1º de janeiro, na ERS-135, no quilômetro 68, no trevo de Capo-Erê, nas proximidades de…",
+   "data": "2027-01-01T10:51:06.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Primeiro homicídio de 2027 em Passo Fundo: homem é morto a tiros no bairro Zachia",
+   "link": "https://rduirapuru.com.br/primeiro-homicidio-de-2027-em-passo-fundo-homem-e-morto-a-tiros-no-bairro-zachia/",
+   "resumo": "Os primeiros momentos de 2027 já foram marcados pela violência em Passo Fundo. O município registrou, na madrugada desta sexta-feira, dia 1º de janeiro, o…",
+   "data": "2027-01-01T10:33:45.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Santa Rosa recebe Os Atuais na primeira festa de 2027",
+   "link": "https://jornalnoroeste.com.br/guairafm/noticia/entretenimento/santa-rosa-recebe-os-atuais-na-primeira-festa-de-2027",
+   "resumo": "Super Sexta será realizada no Círculo Operário, com Yuri Rodrigues e Banda e a estreia de Geno nos vocais dos Reis do Baile.",
+   "data": "2027-01-01T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Santa Rosa Futsal confirma Ruan Krombauer para a temporada 2027",
+   "link": "https://jornalnoroeste.com.br/guairafm/noticia/esporte/santa-rosa-futsal-confirma-ruan-krombauer-para-a-temporada-2027",
+   "resumo": "Atleta chega após três temporadas na ASAF, enquanto o clube também assegura a continuidade de profissionais da preparação física e recuperação dos jogadores.",
+   "data": "2027-01-01T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Chuvas provocam danos em estradas e pontes no interior de Santa Rosa",
+   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/regiao/chuvas-provocam-danos-em-estradas-e-pontes-no-interior-de-santa-rosa",
+   "resumo": "Coordenadoria de Obras Rural intensificou os trabalhos de recuperação de estradas, desobstrução de vias e reconstrução de travessias em diferentes comunidades…",
+   "data": "2027-01-01T09:00:00.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Estrada Osmar da Silveira, no bairro Cruzeiro, receberá pavimentação com pedras irregulares",
+   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/obras/estrada-osmar-da-silveira-no-bairro-cruzeiro-recebera-pavimentacao-com-pedras-irregulares",
+   "resumo": "Obra terá investimento de aproximadamente R$ 209 mil e prazo de execução de 150 dias. Bairro encerra 2026 com 14 obras de pavimentação concluídas, que somam…",
+   "data": "2027-01-01T09:00:00.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Usina de amônia verde em Passo Fundo avança com testes de campo e prevê obras para 2027",
+   "link": "https://rduirapuru.com.br/usina-de-amonia-verde-em-passo-fundo-avanca-com-testes-de-campo-e-preve-obras-para-2027/",
+   "resumo": "O projeto de instalação da primeira usina-escola de amônia verde do Brasil, em parceria entre a BeGreen e a Universidade de Passo Fundo (UPF), avançou mais uma…",
+   "data": "2027-01-01T08:09:00.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Hospital Bom Pastor amplia atendimentos e projeta nova estrutura para 2027",
+   "link": "https://mundial.fm.br/hospital-bom-pastor-amplia-atendimentos-e-projeta-nova-estrutura-para-2027/",
+   "resumo": "O Hospital Bom Pastor, de Ijuí, encerra 2026 com crescimento no número de atendimentos, implantação de novos serviços e planejamento de investimentos para os…",
+   "data": "2027-01-01T08:00:31.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "El Niño favorece o agronegócio gaúcho, mas possível La Niña já entra no radar para 2027",
+   "link": "https://mundial.fm.br/el-nino-favorece-o-agronegocio-gaucho-mas-possivel-la-nina-ja-entra-no-radar-para-2027/",
+   "resumo": "O fenômeno El Niño continua influenciando as condições climáticas no Rio Grande do Sul e deve permanecer atuante durante o verão de 2026/2027. Apesar da…",
+   "data": "2027-01-01T08:00:12.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Ijuí fecha os primeiros 11 meses de 2026 com saldo negativo na geração de empregos formais",
+   "link": "https://mundial.fm.br/ijui-fecha-os-primeiros-11-meses-de-2026-com-saldo-negativo-na-geracao-de-empregos-formais/",
+   "resumo": "Enquanto o Brasil acumulou saldo positivo de 1.248.384 empregos com carteira assinada entre janeiro e novembro de 2026, Ijuí apresentou resultado negativo no…",
+   "data": "2027-01-01T08:00:08.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "Nova lei estabelece idade máxima de 35 anos para ingresso nas polícias militares e nos bombeiros",
+   "link": "https://mundial.fm.br/nova-lei-estabelece-idade-maxima-de-35-anos-para-ingresso-nas-policias-militares-e-nos-bombeiros/",
+   "resumo": "Uma nova legislação estabelece em 35 anos a idade máxima para ingresso nas Polícias Militares e nos Corpos de Bombeiros Militares de todos os estados…",
+   "data": "2027-01-01T08:00:02.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Hospital de Clínicas de Passo Fundo encerra 2026 com expansões, valorização do legado e novos projetos para 2027",
+   "link": "https://rduirapuru.com.br/hospital-de-clinicas-de-passo-fundo-encerra-2026-com-expansoes-valorizacao-do-legado-e-novos-projetos-para-2027/",
+   "resumo": "O Hospital de Clínicas de Passo Fundo (HCPF) encerra 2026 executando um ciclo de transformações estruturais, assistenciais e tecnológicas que reforçam seu…",
+   "data": "2027-01-01T07:54:00.000Z"
+  },
+  {
+   "fonte": "radio-mundial",
+   "titulo": "FGF detalha tabela do Gauchão 2027 e define datas e horários dos jogos do São Luiz na primeira fase",
+   "link": "https://mundial.fm.br/fgf-confirma-datas-e-horarios-das-primeiras-rodadas-do-gauchao-2027/",
+   "resumo": "A Federação Gaúcha de Futebol divulgou a tabela detalhada das rodadas do Campeonato Gaúcho de 2027. A competição começa no dia 9 de janeiro e tem encerramento…",
+   "data": "2027-01-01T07:26:34.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "APAE de Passo Fundo encerra 2026 com avanços históricos e prepara expansão para os 60 anos",
+   "link": "https://rduirapuru.com.br/apae-de-passo-fundo-encerra-2026-com-avancos-historicos-e-prepara-expansao-para-os-60-anos/",
+   "resumo": "A ampliação dos serviços de reabilitação, o fortalecimento da produção científica e o reconhecimento nacional marcaram 2026 na APAE de Passo Fundo. Entre os…",
+   "data": "2027-01-01T07:03:00.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Vagas de empregos formais cresce 0,15% em Passo Fundo até novembro",
+   "link": "https://rduirapuru.com.br/vagas-de-empregos-formais-cresce-015-em-passo-fundo-ate-novembro/",
+   "resumo": "Passo Fundo registrou crescimento de 0,15% no estoque de empregos formais até novembro de 2026, alcançando 77.646 trabalhadores com carteira assinada. Os dados…",
+   "data": "2027-01-01T07:00:00.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Natal Ecológico do Boqueirão Legal terá programação de encerramento neste fim de semana",
+   "link": "https://rduirapuru.com.br/natal-ecologico-do-boqueirao-legal-tera-programacao-de-encerramento-neste-fim-de-semana/",
+   "resumo": "Evento terá atrações musicais na sexta, sábado e domingo; mais de 50 mil pessoas já passaram pelas praças nesta edição O Natal Ecológico do Boqueirão Legal…",
+   "data": "2027-01-01T07:00:00.000Z"
+  },
   {
    "fonte": "radio-progresso",
    "titulo": "27ª Delegacia de Polícia Regional de São Luiz Gonzaga apresenta balanço das atividades operacionais do ano de 2026",
@@ -247,13 +394,6 @@
    "data": "2026-12-31T12:34:52.000Z"
   },
   {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Rádios Noroeste e Guaíra FM realizam primeira blitz nesta quinta-feira",
-   "link": "https://jornalnoroeste.com.br/guairafm/noticia/comportamento/radios-noroeste-e-guaira-fm-realizam-primeira-blitz-nesta-quinta-feira",
-   "resumo": "Ação acontece a partir das 15h, em frente à Empresa Jornalística Noroeste, com distribuição gratuita de pipoca, adesivagem de veículos, pizza e chopp.",
-   "data": "2026-12-31T12:34:27.000Z"
-  },
-  {
    "fonte": "uirapuru",
    "titulo": "Comércio de Passo Fundo teve Natal abaixo da expectativa; endividamento atinge 82% das famílias e 42,1% dos lojistas projetam queda nas vendas no primeiro trimestre de 2027",
    "link": "https://rduirapuru.com.br/comercio-de-passo-fundo-teve-natal-abaixo-da-expectativa-endividamento-atinge-82-das-familias-e-421-dos-lojistas-projetam-queda-nas-vendas-no-primeiro-trimestre-de-2027/",
@@ -317,13 +457,6 @@
    "data": "2026-12-31T12:00:28.000Z"
   },
   {
-   "fonte": "radio-mundial",
-   "titulo": "Endividamento das famílias gaúchas cai para 84,9%, mas inadimplência ainda preocup",
-   "link": "https://mundial.fm.br/ndividamento-das-familias-gauchas-cai-para-849-mas-inadimplencia-ainda-preocup/",
-   "resumo": "O percentual de famílias endividadas no Rio Grande do Sul caiu para 84,9% em novembro, segundo levantamento da Fecomércio-RS. A inadimplência também apresentou…",
-   "data": "2026-12-31T12:00:07.000Z"
-  },
-  {
    "fonte": "radio-progresso",
    "titulo": "Oito adultos e duas crianças ficam presos em teleférico em parque de Santo Cristo",
    "link": "https://radioprogresso.com.br/oito-adultos-e-duas-criancas-ficam-presos-em-teleferico-em-parque-de-santo-cristo/",
@@ -357,20 +490,6 @@
    "link": "https://radioprogresso.com.br/defesa-civil-registra-178-ocorrencias-em-165-municipios-apos-temporais-no-rio-grande-do-sul-dois-obitos-foram-contabilizados-no-estado/",
    "resumo": "A Defesa Civil do Rio Grande do Sul contabiliza 178 ocorrências em 165 municípios em decorrência dos temporais que atingem o Estado desde segunda-feira, 28…",
    "data": "2026-12-31T11:12:48.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Governo prorroga prazo para exigência de biometria em benefícios sociais",
-   "link": "https://jornalnoroeste.com.br/noticia/economia-negocios/governo-prorroga-prazo-para-exigencia-de-biometria-em-beneficios-sociais",
-   "resumo": "Prazo para adequação às regras de cadastro biométrico foi prorrogado até 30 de junho de 2027. Medida contempla o Bolsa Família, benefícios do INSS…",
-   "data": "2026-12-31T11:04:56.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Balsas de Porto Vera Cruz e Porto Mauá terão horários especiais no Ano-Novo",
-   "link": "https://jornalnoroeste.com.br/guairafm/noticia/regiao/balsas-de-porto-vera-cruz-e-porto-maua-terao-horarios-especiais-no-ano-novo",
-   "resumo": "Travessias internacionais com a Argentina terão alterações no funcionamento nos dias 31 de dezembro e 1º de janeiro. Em Porto Vera Cruz, o serviço ficará…",
-   "data": "2026-12-31T11:00:00.000Z"
   },
   {
    "fonte": "alto-uruguai",
@@ -408,13 +527,6 @@
    "data": "2026-12-31T09:37:53.000Z"
   },
   {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Receita Federal anuncia implantação gradual de sistema de cobrança automática de impostos a partir de 2027",
-   "link": "https://jornalnoroeste.com.br/noticia/economia-negocios/receita-federal-anuncia-implantacao-gradual-de-sistema-de-cobranca-automatica-de-impostos-a-partir-de-2027",
-   "resumo": "Conhecido como split payment, mecanismo permitirá o recolhimento da CBS e do IBS no momento da liquidação das transações financeiras. Primeira etapa será…",
-   "data": "2026-12-31T09:36:08.000Z"
-  },
-  {
    "fonte": "uirapuru",
    "titulo": "Enquanto muitos celebram, profissionais seguem de plantão para garantir a saúde e a segurança no fim de ano",
    "link": "https://rduirapuru.com.br/enquanto-muitos-celebram-profissionais-seguem-de-plantao-para-garantir-a-saude-e-a-seguranca-no-fim-de-ano/",
@@ -422,67 +534,11 @@
    "data": "2026-12-31T09:12:00.000Z"
   },
   {
-   "fonte": "radio-mundial",
-   "titulo": "Moradora de Catuípe morre após árvore cair sobre carro durante temporal em Erechim",
-   "link": "https://mundial.fm.br/moradora-de-catuipe-morre-apos-arvore-cair-sobre-carro-durante-temporal-em-erechim/",
-   "resumo": "Um grave acidente registrado na tarde desta quarta-feira (30) resultou na morte de Silvana Taís Bester Karrei, de 38 anos, na ERS-331, entre Erechim e Gaurama…",
-   "data": "2026-12-31T07:50:15.000Z"
-  },
-  {
-   "fonte": "radio-mundial",
-   "titulo": "São Luiz perde para o Ypiranga no último amistoso antes da estreia no Gauchão 2027",
-   "link": "https://mundial.fm.br/sao-luiz-perde-para-o-ypiranga-no-ultimo-amistoso-antes-da-estreia-no-gauchao-2027/",
-   "resumo": "O São Luiz encerrou sua preparação para o Campeonato Gaúcho de 2027 com um resultado negativo. Na noite desta quarta-feira (30), o time de Ijuí enfrentou o…",
-   "data": "2026-12-31T07:30:10.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Emergências dos principais hospitais encerram 2026 com alta demanda e pressão sobre os atendimentos em Passo Fundo",
-   "link": "https://rduirapuru.com.br/emergencias-dos-principais-hospitais-encerram-2026-com-alta-demanda-e-pressao-sobre-os-atendimentos-em-passo-fundo/",
-   "resumo": "As emergências dos dois principais hospitais de Passo Fundo encerram 2026 ainda sob pressão da elevada procura por atendimento. Embora o cenário tenha…",
-   "data": "2026-12-31T07:17:00.000Z"
-  },
-  {
-   "fonte": "radio-mundial",
-   "titulo": "Prefeitura de Ijuí decreta turno único",
-   "link": "https://mundial.fm.br/prefeitura-de-ijui-decreta-turno-unico/",
-   "resumo": "A Prefeitura de Ijuí informa que, conforme o Decreto Executivo nº 9.858, de 29 de dezembro de 2026, será adotado turno único nas repartições públicas…",
-   "data": "2026-12-31T07:13:42.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Ano novo altera funcionamento do comércio e dos serviços em Passo Fundo",
-   "link": "https://rduirapuru.com.br/ano-novo-altera-funcionamento-do-comercio-e-dos-servicos-em-passo-fundo/",
-   "resumo": "A chegada de 2027 provoca mudanças no funcionamento do comércio e dos serviços em Passo Fundo. Nesta quinta-feira (31), véspera de Ano Novo, diversos…",
-   "data": "2026-12-31T07:06:00.000Z"
-  },
-  {
-   "fonte": "radio-mundial",
-   "titulo": "Bozano recebe primeira edição da Corrida de Cross Country da Granja e Cantina Vieira",
-   "link": "https://mundial.fm.br/bozano-recebe-primeira-edicao-da-corrida-de-cross-country-da-granja-e-cantina-vieira/",
-   "resumo": "O município de Bozano será palco, no dia 10 de janeiro de 2027, da primeira edição da Corrida de Cross Country da Granja e Cantina Vieira. O evento será…",
-   "data": "2026-12-31T07:00:43.000Z"
-  },
-  {
-   "fonte": "radio-mundial",
-   "titulo": "Solidariedade: Unimed Noroeste/RS destina materiais escolares ao Lar Bom Abrigo de Ijuí",
-   "link": "https://mundial.fm.br/solidariedade-unimed-noroeste-rs-destina-materiais-escolares-ao-lar-bom-abrigo-de-ijui/",
-   "resumo": "Uma ação de solidariedade e compromisso social vai contribuir para o início do próximo ano letivo de crianças e adolescentes acolhidos pelo Lar Bom Abrigo, em…",
-   "data": "2026-12-31T07:00:31.000Z"
-  },
-  {
    "fonte": "grupo-reporter",
    "titulo": "São Luiz perde para o Ypiranga no último amistoso da pré-temporada",
    "link": "https://gruporeporter.com.br/sao-luiz-perde-para-o-ypiranga-no-ultimo-amistoso-da-pre-temporada/",
    "resumo": "Foto: Genaro Caetano/YFC O São Luiz foi derrotado pelo Ypiranga por 2 a 1 na noite desta quarta-feira, dia 30, no Estádio Colosso da Lagoa, em Erechim. A…",
    "data": "2026-12-31T00:14:00.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Identificada a vítima de Gaurama: mulher estava grávida de quatro meses",
-   "link": "https://rduirapuru.com.br/identificada-a-vitima-de-gaurama-mulher-estava-gravida-de-quatro-meses/",
-   "resumo": "Uma mulher grávida de aproximadamente quatro meses morreu na tarde desta quarta-feira (30) após uma árvore cair sobre o carro em que ela estava na ERS-331…",
-   "data": "2026-12-30T23:37:00.000Z"
   },
   {
    "fonte": "radio-progresso",
@@ -534,60 +590,11 @@
    "data": "2026-12-30T19:47:00.000Z"
   },
   {
-   "fonte": "uirapuru",
-   "titulo": "Rajadas de vento provocam danos em diferentes bairros de Passo Fundo nesta quarta-feira",
-   "link": "https://rduirapuru.com.br/rajadas-de-vento-provocam-danos-em-diferentes-bairros-de-passo-fundo-nesta-quarta-feira/",
-   "resumo": "A tarde desta quarta-feira (30) foi marcada por fortes rajadas de vento em Passo Fundo, que provocaram danos em diferentes pontos da cidade. No quartel do…",
-   "data": "2026-12-30T19:28:08.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "URGENTE: Árvore cai sobre carro e deixa uma pessoa morta na RS-331, em Gaurama",
-   "link": "https://rduirapuru.com.br/urgente-arvore-cai-sobre-carro-e-deixa-uma-pessoa-morta-na-rs-331-em-gaurama/",
-   "resumo": "Um acidente registrado na tarde desta quarta-feira (30) na RS-331, no trecho entre Erechim e Gaurama, no Norte do Rio Grande do Sul, deixou uma mulher de 37…",
-   "data": "2026-12-30T19:24:08.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Com incentivo do Pé-de-Meia, abandono escolar no ensino médio público cai 61% no Brasil em três anos",
    "link": "https://radioaltouruguai.com.br/com-incentivo-do-pe-de-meia-abandono-escolar-no-ensino-medio-publico-cai-61-no-brasil-em-tres-anos/",
    "resumo": "Impulsionado por políticas públicas federais de permanência estudantil – como o programa Pé-de-Meia –, o abandono escolar no ensino médio da rede pública…",
    "data": "2026-12-30T18:56:44.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Rodovias do RS devem receber mais de 724 mil veículos durante o feriadão de Ano Novo",
-   "link": "https://rduirapuru.com.br/rodovias-do-rs-devem-receber-mais-de-724-mil-veiculos-durante-o-feriadao-de-ano-novo/",
-   "resumo": "Mais de 724 mil veículos devem circular pelas principais rodovias administradas pela Empresa Gaúcha de Rodovias (EGR) durante o feriadão de Ano Novo. A…",
-   "data": "2026-12-30T18:54:43.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Hospital São Vicente de Paulo utiliza tecnologia inédita no interior do RS para tratar arritmia cardíaca",
-   "link": "https://rduirapuru.com.br/hospital-sao-vicente-de-paulo-utiliza-tecnologia-inedita-no-interior-do-rs-para-tratar-arritmia-cardiaca/",
-   "resumo": "O tratamento de arritmias cardíacas ganhou uma nova alternativa tecnológica em Passo Fundo. O Hospital São Vicente de Paulo (HSVP) realizou um procedimento…",
-   "data": "2026-12-30T18:53:23.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Tragédia em Búzios: polícia investiga falta de coletes salva-vidas em lancha que transportava família de goleiro do Santos",
-   "link": "https://rduirapuru.com.br/tragedia-em-buzios-policia-investiga-falta-de-coletes-salva-vidas-em-lancha-que-transportava-familia-de-goleiro-do-santos/",
-   "resumo": "A Polícia Civil investiga possíveis irregularidades na lancha envolvida no acidente que matou quatro pessoas na região da Praia dos Ossos, em Armação dos…",
-   "data": "2026-12-30T18:43:48.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Moraes mantém pena de 27 anos de Bolsonaro e afasta parte dos benefícios da Lei da Dosimetria",
-   "link": "https://rduirapuru.com.br/moraes-mantem-pena-de-27-anos-de-bolsonaro-e-afasta-parte-dos-beneficios-da-lei-da-dosimetria/",
-   "resumo": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu manter a condenação de 27 anos e três meses de prisão imposta ao ex-presidente Jair…",
-   "data": "2026-12-30T18:43:17.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Daniel Vorcaro segue internado em hospital de Brasília após biópsia para investigar alterações abdominais",
-   "link": "https://rduirapuru.com.br/daniel-vorcaro-segue-internado-em-hospital-de-brasilia-apos-biopsia-para-investigar-alteracoes-abdominais/",
-   "resumo": "O empresário Daniel Vorcaro, ex-proprietário do Banco Master, permanece internado em um hospital particular de Brasília nesta quarta-feira (30). Ele foi…",
-   "data": "2026-12-30T18:42:51.000Z"
   },
   {
    "fonte": "alto-uruguai",
@@ -630,13 +637,6 @@
    "link": "https://radioaltouruguai.com.br/brigada-militar-recebe-21-novos-soldados-para-reforcar-o-policiamento-na-regiao-celeiro/",
    "resumo": "Nesta terça-feira (29), a Brigada Militar, através do 7º BPM (Batalhão de Polícia Militar) recebeu na sede do batalhão, em Três Passos, 21 novos soldados, que…",
    "data": "2026-12-30T14:21:09.000Z"
-  },
-  {
-   "fonte": "alto-uruguai",
-   "titulo": "Hospital de Tenente Portela abrirá inscrições para Residência de Enfermagem em Obstetrícia 2027",
-   "link": "https://radioaltouruguai.com.br/hospital-de-tenente-portela-abrira-inscricoes-para-residencia-de-enfermagem-em-obstetricia-2027/",
-   "resumo": "O Hospital Santo Antônio, de Tenente Portela, está com inscrições abertas para o Processo Seletivo 2027 do Programa de Residência de Enfermagem em Obstetrícia…",
-   "data": "2026-12-30T13:44:18.000Z"
   },
   {
    "fonte": "sao-luiz",
