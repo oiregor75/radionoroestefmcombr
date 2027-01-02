@@ -52,8 +52,11 @@ const cartao = (n, h = "h3") => { const f = fonteDe[n.fonte]; return `<article c
 <${h}><a href="${e(n.link)}" target="_blank" rel="noopener">${e(n.titulo)}</a></${h}>
 ${n.resumo ? `<p>${e(n.resumo)}</p>` : ""}<span class="news-link">Leia em ${e(f.nome)} ↗</span>
 </article>`; };
-const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>PUBLICIDADE</small><a href="/anuncie/"><strong>Espaço para anúncios</strong><span>Anuncie aqui</span></a></aside>`;
+const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>Publicidade</small><a href="/anuncie/"><strong>Espaço para anúncios</strong><span>Anuncie aqui</span></a></aside>`;
 const menuRegioes = atual => `<nav class="regions" aria-label="Regiões"><a href="/"${atual === "" ? ' aria-current="page"' : ""}>Todas</a>${REGIOES.map(r => `<a href="/${r.id}/"${atual === r.id ? ' aria-current="page"' : ""}>${e(r.nome)}</a>`).join("")}</nav>`;
+// Dial: só as rádios que trazem a frequência no nome. Para incluir outra, escreva a frequência no nome dela em config.mjs.
+const DIAL = FONTES.map(f => [f, parseFloat((f.nome.match(/(\d{2,3}(?:,\d)?)/) || [])[1]?.replace(",", "."))]).filter(x => x[1]).sort((a, b) => a[1] - b[1]);
+const dial = `<nav class="dial" aria-label="Rádios pela frequência"><div>${Array.from({ length: 41 }, (_, i) => `<i style="left:${i * 2.5}%"${i % 4 ? (i % 4 === 1 ? ` hidden` : "") : ` data-n="${88 + i / 2}"`}></i>`).join("")}${DIAL.map(([f, n], i) => `<a class="${i % 2 ? "b" : "a"}" style="left:${(n - 88) * 5}%" href="/${f.regiao}/"><strong>${String(n).replace(".", ",")}</strong>${e(f.nome.replace(/ ?(FM )?\d.*/, ""))}<span>${e(f.cidade)}</span></a>`).join("")}</div></nav>`;
 const busca = `<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar por palavra, rádio ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>`;
 
 function pagina({ caminho, titulo, descricao, corpo, dados = [], indexar = true }) {
@@ -84,7 +87,7 @@ ${indexar ? `<link rel="canonical" href="${url}">` : '<meta name="robots" conten
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <header class="site-header"><div class="wrap header-inner">
-<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">RNB</span><span><strong>${e(SITE.name)}</strong><small>NOTÍCIAS DAS RÁDIOS DO NOROESTE</small></span></a>
+<a class="brand" href="/"><span class="brand-mark" aria-hidden="true">RNB</span><span><strong>${e(SITE.name)}</strong><small>Notícias de ${FONTES.length} emissoras</small></span></a>
 <nav class="main-nav" aria-label="Navegação principal"><a href="/">Notícias</a><a href="/radios/">Rádios</a><a href="/#sobre">Sobre</a><a class="cta" href="/anuncie/">Anuncie</a></nav>
 </div></header>
 <main class="wrap" id="conteudo">
@@ -109,8 +112,8 @@ const recentes = noticias.filter(n => !vistas.has(n.fonte) && vistas.add(n.fonte
 saida.set("index.html", pagina({
   caminho: "/", titulo: "Rádio Noroeste: notícias das rádios do Noroeste do Brasil",
   descricao: "Procurando rádio noroeste? Veja as notícias mais recentes das rádios Noroeste de Santa Rosa, Vazante, Goiânia e DF e de outras emissoras do Noroeste.",
-  corpo: `<section class="intro"><div><p class="eyebrow">AS RÁDIOS EM UM SÓ LUGAR</p><h1>As notícias das <span>rádios do Noroeste</span></h1><p class="intro-copy">Portal independente com o que as rádios do Noroeste estão publicando. Procura uma emissora? <a href="/radios/">Veja as rádios por cidade</a>.</p>${selo}</div></section>
-${menuRegioes("")}
+  corpo: `<section class="intro"><div><h1>As notícias das rádios do Noroeste</h1><p class="intro-copy">Portal independente com o que as rádios do Noroeste estão publicando. Procura uma emissora? <a href="/radios/">Veja as rádios por cidade</a>.</p>${selo}</div></section>
+${dial}${menuRegioes("")}
 ${espaco("topo")}
 ${busca}
 <section class="region-block"><div class="section-heading"><h2>Brasil: a mais recente de cada rádio</h2></div><div class="news-grid">${recentes.map(n => cartao(n)).join("\n")}</div></section>
