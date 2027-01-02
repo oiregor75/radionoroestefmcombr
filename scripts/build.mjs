@@ -54,8 +54,8 @@ ${n.resumo ? `<p>${e(n.resumo)}</p>` : ""}<span class="news-link">Leia em ${e(f.
 </article>`; };
 const espaco = (posicao, regiao = "") => `<aside class="parceiro" data-posicao="${posicao}" data-regiao="${regiao}" aria-label="Publicidade"><small>Publicidade</small><a href="/anuncie/"><strong>Espaço para anúncios</strong><span>Anuncie aqui</span></a></aside>`;
 const menuRegioes = atual => `<nav class="regions" aria-label="Regiões"><a href="/"${atual === "" ? ' aria-current="page"' : ""}>Todas</a>${REGIOES.map(r => `<a href="/${r.id}/"${atual === r.id ? ' aria-current="page"' : ""}>${e(r.nome)}</a>`).join("")}</nav>`;
-// Dial: rádios com o campo "dial" em config.mjs. Frequências iguais dividem a mesma etiqueta.
-const DIAL = Object.values(FONTES.flatMap(f => (f.dial || []).map(([mhz, nome, cidade]) => ({ mhz, regiao: f.regiao, nome: nome || f.nome.replace(/ ?(FM )?\d.*/, ""), cidade: cidade || f.cidade })))
+// Dial: só as rádios com "Noroeste" no nome (decisão de 02/01/2027) e com o campo "dial" em config.mjs. Frequências iguais dividem a mesma etiqueta.
+const DIAL = Object.values(FONTES.filter(f => /noroeste/i.test(f.nome)).flatMap(f => (f.dial || []).map(([mhz, nome, cidade]) => ({ mhz, regiao: f.regiao, nome: nome || f.nome.replace(/ ?(FM )?\d.*/, ""), cidade: cidade || f.cidade })))
   .reduce((g, x) => ((g[x.mhz] ||= { mhz: x.mhz, radios: [] }).radios.push(x), g), {})).sort((a, b) => a.mhz - b.mhz);
 // Largura aproximada da etiqueta, em MHz (dial de 20 MHz com pelo menos 1040 px).
 for (const d of DIAL) d.fim = d.mhz + (Math.max(...d.radios.map(r => d.radios.length > 1 ? r.nome.length + r.cidade.length + 2 : Math.max(r.nome.length, r.cidade.length))) * 7.4 + 22) / 52;
@@ -71,7 +71,7 @@ const alturas = (i, fim) => {
 };
 const ALTURA = alturas(0, [0, 0, 0, 0]);
 if (!ALTURA) console.warn("Dial: as etiquetas não couberam sem encostar umas nas outras.");
-const dial = `<nav class="dial" aria-label="Rádios pela frequência"><div>${Array.from({ length: 41 }, (_, i) => `<i style="left:${i * 2.5}%"${i % 4 ? (i % 4 === 1 ? ` hidden` : "") : ` data-n="${88 + i / 2}"`}></i>`).join("")}${DIAL.map((d, i) => `<div class="h${ALTURA ? ALTURA[i] : i % 4}" style="left:${((d.mhz - 88) * 5).toFixed(1)}%"><strong>${d.mhz.toFixed(1).replace(".", ",")}</strong>${d.radios.map(r => `<a href="/${r.regiao}/">${e(r.nome)}${d.radios.length > 1 ? `, ` : ""}<span${d.radios.length > 1 ? "" : ` class="linha"`}>${e(r.cidade)}</span></a>`).join("")}</div>`).join("")}</div></nav>`;
+const dial = `<nav class="dial${ALTURA?.every(h => h === 1 || h === 2) ? " baixo" : ""}" aria-label="Rádios pela frequência"><div>${Array.from({ length: 41 }, (_, i) => `<i style="left:${i * 2.5}%"${i % 4 ? (i % 4 === 1 ? ` hidden` : "") : ` data-n="${88 + i / 2}"`}></i>`).join("")}${DIAL.map((d, i) => `<div class="h${ALTURA ? ALTURA[i] : i % 4}" style="left:${((d.mhz - 88) * 5).toFixed(1)}%"><strong>${d.mhz.toFixed(1).replace(".", ",")}</strong>${d.radios.map(r => `<a href="/${r.regiao}/">${e(r.nome)}${d.radios.length > 1 ? `, ` : ""}<span${d.radios.length > 1 ? "" : ` class="linha"`}>${e(r.cidade)}</span></a>`).join("")}</div>`).join("")}</div></nav>`;
 const busca = `<label class="busca"><span class="sr-only">Filtrar manchetes</span><input id="busca" type="search" placeholder="Filtrar por palavra, rádio ou cidade" autocomplete="off"></label><p id="busca-vazia" class="notice" hidden>Nenhuma manchete encontrada com esse termo.</p>`;
 
 function pagina({ caminho, titulo, descricao, corpo, dados = [], indexar = true }) {

@@ -33,6 +33,7 @@ h1,h2,.brand strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif!imp
 .dial i{position:absolute;top:186px;width:1px;height:12px;background:#8fa3b8}.dial i[data-n]{height:22px;width:2px;background:#f3d9b8}.dial i[data-n]::after{content:attr(data-n);position:absolute;top:4px;left:7px;color:#f3d9b8;font:600 15px/1 Barlow}
 .dial div div{position:absolute;color:#fff;font-size:15px;line-height:1.2;white-space:nowrap;padding-left:9px;border-left:3px solid #f0a04b}
 .dial .h0{top:16px;height:170px}.dial .h1{top:102px;height:84px}.dial .h2{top:208px;height:84px;padding-top:12px}.dial .h3{top:208px;height:172px;padding-top:100px}
+.dial.baixo>div{height:308px;margin-top:-86px}@media(max-width:700px){.dial.baixo>div{min-width:390px;margin-right:40px}.dial.baixo i:not([data-n]){display:none}}
 .dial .h0,.dial .h3{pointer-events:none}.dial .h0 a,.dial .h3 a{pointer-events:auto}
 .dial strong{display:block;font:700 30px/1 "Barlow Condensed";color:#f6b25f}.dial a{display:block;width:max-content;color:#fff;text-decoration:none}.dial span{color:#c3d0dd}.dial .linha{display:block}.dial a:hover{text-decoration:underline}
 .regions a{border-radius:8px;font-size:15px}
