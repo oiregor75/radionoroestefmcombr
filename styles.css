@@ -29,11 +29,12 @@ body,.busca input,.news-card h3,.news-card h2{font-family:Barlow,"Segoe UI",sans
 h1,h2,.brand strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;letter-spacing:0!important}
 .brand strong{font-size:25px;font-weight:700}.brand small{font-size:14px;letter-spacing:0}
 .intro{padding:34px 0 10px;border:0}.intro h1{font-size:clamp(38px,6vw,68px);line-height:1;font-weight:700}
-.dial{margin:22px 0 26px;background:#172d46;border-radius:10px;overflow-x:auto}.dial>div{position:relative;height:218px;min-width:900px;margin:0 70px}
-.dial i{position:absolute;top:98px;width:1px;height:12px;background:#8fa3b8}.dial i[data-n]{height:22px;width:2px;background:#f3d9b8}.dial i[data-n]::after{content:attr(data-n);position:absolute;top:0;left:7px;color:#f3d9b8;font:600 15px/1 Barlow}
-.dial a{position:absolute;color:#fff;font-size:15px;line-height:1.2;text-decoration:none;white-space:nowrap;padding-left:9px;border-left:3px solid #f0a04b}
-.dial a.a{top:14px;height:96px}.dial a.b{top:110px;height:94px;padding-top:26px}
-.dial strong{display:block;font:700 30px/1 "Barlow Condensed";color:#f6b25f}.dial span{display:block;color:#c3d0dd}.dial a:hover{text-decoration:underline}
+.dial{margin:22px 0 26px;background:#172d46;border-radius:10px;overflow-x:auto}.dial>div{position:relative;height:396px;min-width:1040px;margin:0 56px 0 24px}
+.dial i{position:absolute;top:186px;width:1px;height:12px;background:#8fa3b8}.dial i[data-n]{height:22px;width:2px;background:#f3d9b8}.dial i[data-n]::after{content:attr(data-n);position:absolute;top:4px;left:7px;color:#f3d9b8;font:600 15px/1 Barlow}
+.dial div div{position:absolute;color:#fff;font-size:15px;line-height:1.2;white-space:nowrap;padding-left:9px;border-left:3px solid #f0a04b}
+.dial .h0{top:16px;height:170px}.dial .h1{top:102px;height:84px}.dial .h2{top:208px;height:84px;padding-top:12px}.dial .h3{top:208px;height:172px;padding-top:100px}
+.dial .h0,.dial .h3{pointer-events:none}.dial .h0 a,.dial .h3 a{pointer-events:auto}
+.dial strong{display:block;font:700 30px/1 "Barlow Condensed";color:#f6b25f}.dial a{display:block;width:max-content;color:#fff;text-decoration:none}.dial span{color:#c3d0dd}.dial .linha{display:block}.dial a:hover{text-decoration:underline}
 .regions a{border-radius:8px;font-size:15px}
 .section-heading h2{font-size:34px}
 .news-grid{display:block!important;border-top:2px solid #172d46}
@@ -42,6 +43,6 @@ h1,h2,.brand strong{font-family:"Barlow Condensed","Arial Narrow",sans-serif!imp
 .news-card time{font-size:15px;font-weight:600;color:#172d46}.news-card .news-source{font-size:15px;color:#8a4f16}
 .news-card h3,.news-card h2{margin:0 0 4px!important;font-size:22px!important;font-weight:600!important;line-height:1.25!important}.news-card p{margin:0;max-width:75ch;font-size:16px}
 .news-card .news-link{margin-top:6px;font-size:15px}
-@media(max-width:700px){.news-card{grid-template-columns:1fr}.news-card .news-meta{grid-row:auto;margin-bottom:4px}.dial>div{margin:0 40px 0 24px}}
+@media(max-width:700px){.news-card{grid-template-columns:1fr}.news-card .news-meta{grid-row:auto;margin-bottom:4px}}
 .news-card h2,.news-card h3,.source-card strong,.parceiro strong{font-family:Barlow,"Segoe UI",sans-serif!important}
 .intro+.regions{margin-top:16px}
