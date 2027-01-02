@@ -1,6 +1,69 @@
 {
- "atualizado": "2027-01-02T12:09:22.614Z",
+ "atualizado": "2027-01-02T16:11:17.290Z",
  "noticias": [
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Motorista fica ferido em acidente em rodovia de Independência",
+   "link": "https://radioprogresso.com.br/motorista-fica-ferido-em-acidente-em-rodovia-de-independencia/",
+   "resumo": "O Corpo de Bombeiros Militar de Três de Maio atendeu acidente de trânsito no começo da madrugada de hoje. Na ERS-342, município de Independência, houve saída…",
+   "data": "2027-01-02T15:25:08.000Z"
+  },
+  {
+   "fonte": "noroeste-santa-rosa",
+   "titulo": "Ligue 180 registra aumento de 101,8% na procura por orientações sobre proteção às mulheres",
+   "link": "https://jornalnoroeste.com.br/noticia/geral/ligue-180-registra-aumento-de-101-8-na-procura-por-orientacoes-sobre-protecao-as-mulheres-em-dezembro",
+   "resumo": "Buscas por informações sobre medidas protetivas sobem 101,8% em 2026",
+   "data": "2027-01-02T15:00:00.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Incêndio causa danos em casa e destrói veículo em Santa Rosa",
+   "link": "https://radioprogresso.com.br/incendio-causa-danos-em-casa-e-destroi-veiculo-em-santa-rosa/",
+   "resumo": "Uma casa foi destruída por um incêndio registrado por volta das 2h da madrugada de hoje, em Santa Rosa. A edificação de alvenaria, com aproximadamente 200 m²…",
+   "data": "2027-01-02T14:17:17.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Junta Militar orienta jovens de Passo Fundo a retirar novo agendamento para inspeções",
+   "link": "https://rduirapuru.com.br/junta-militar-orienta-jovens-de-passo-fundo-a-retirar-novo-agendamento-para-inspecoes/",
+   "resumo": "Sargento Evandro Pinho orienta que os alistados procurem a Junta do Serviço Militar na primeira semana de janeiro para retirar o novo agendamento; segunda fase…",
+   "data": "2027-01-02T13:36:04.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Plantio das lavouras de grãos de verão se aproxima da conclusão no RS",
+   "link": "https://radioaltouruguai.com.br/plantio-das-lavouras-de-graos-de-verao-se-aproxima-da-conclusao-no-rs/",
+   "resumo": "De acordo com o Informativo Conjuntural divulgado pela Emater/RS-Ascar nesta quarta-feira (30/12), a semeadura do milho chegou a 94% da área projetada para o…",
+   "data": "2027-01-02T13:31:33.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Trump confirma ataques em 159 locais do Irã",
+   "link": "https://radioaltouruguai.com.br/trump-confirma-ataques-em-159-locais-do-ira/",
+   "resumo": "O presidente dos Estados Unidos, Donald Trump, divulgou neste sábado (2), na rede Truth Social, um mapa que aponta explosões e ataques em 159 locais de 27…",
+   "data": "2027-01-02T13:16:06.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Cerca de 30 casas sofrem danos com temporal em Eugênio de Castro",
+   "link": "https://radioprogresso.com.br/cerca-de-30-casas-sofrem-danos-com-temporal-em-nova-ramada/",
+   "resumo": "Cerca de 30 casas tiveram danos com o temporal de quarta-feira à tarde, 30, em Eugênio de Castro, a maioria na cidade. Segundo o secretário de Administração…",
+   "data": "2027-01-02T13:09:05.000Z"
+  },
+  {
+   "fonte": "alto-uruguai",
+   "titulo": "Aposta de Crissiumal foi uma das 35 do RS a acertar a quina da Mega da Virada",
+   "link": "https://radioaltouruguai.com.br/aposta-de-crissiumal-foi-uma-das-35-do-rs-a-acertar-a-quina-da-mega-da-virada/",
+   "resumo": "A Mega da Virada 2026 não teve ganhadores do prêmio principal no Rio Grande do Sul, mas 35 apostas feitas no estado chegaram perto de conquistar a bolada…",
+   "data": "2027-01-02T13:07:41.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Foragido da Justiça é preso em Santa Rosa",
+   "link": "https://radioprogresso.com.br/foragido-da-justica-e-preso-em-santa-rosa-2/",
+   "resumo": "Na noite de ontem, 01, a Brigada Militar de Santa Rosa prendeu um homem de 36 anos, foragido do sistema prisional. A detenção aconteceu no bairro Sulina…",
+   "data": "2027-01-02T12:34:42.000Z"
+  },
   {
    "fonte": "uirapuru",
    "titulo": "Motorista morto em acidente na BR-285 será sepultado neste sábado em Coxilha",
@@ -317,13 +380,6 @@
    "data": "2027-01-01T13:46:23.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Homem morre após colisão frontal na BR-468, em Campo Novo",
-   "link": "https://radioprogresso.com.br/homem-morre-apos-colisao-frontal-na-br-468-em-campo-novo/",
-   "resumo": "Um homem de 59 anos morreu numa colisão frontal entre dois automóveis na madrugada desta sexta-feira, 1º, na BR-468, em Campo Novo. O acidente ocorreu por…",
-   "data": "2027-01-01T13:43:17.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta-feira; veja quando chegará a 20",
    "link": "https://radioaltouruguai.com.br/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-feira-veja-quando-chegara-a-20/",
@@ -352,13 +408,6 @@
    "data": "2027-01-01T13:00:37.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Duas pessoas morrem em acidente após veículo sair da pista e pegar fogo no interior de Crissiumal",
-   "link": "https://radioprogresso.com.br/duas-pessoas-morrem-em-acidente-apos-veiculo-sair-da-pista-e-pegar-fogo-no-interior-de-crissiumal/",
-   "resumo": "Duas pessoas morreram e outras duas ficaram feridas num grave acidente de trânsito registrado no início da manhã desta sexta-feira, 01, na ERS-207, na…",
-   "data": "2027-01-01T12:48:49.000Z"
-  },
-  {
    "fonte": "alto-uruguai",
    "titulo": "Homem morre em acidente na BR-468, proximidades do trevo de acesso a Sede Nova",
    "link": "https://radioaltouruguai.com.br/homem-morre-em-acidente-na-br-468-proximidades-do-trevo-de-acesso-a-sede-nova/",
@@ -371,13 +420,6 @@
    "link": "https://radioaltouruguai.com.br/acidente-deixa-dois-mortos-e-outros-dois-feridos-na-ers-207-em-crissiumal/",
    "resumo": "Um acidente de trânsito deixou duas pessoas mortas e outras duas feridas na manhã desta sexta-feira (1º de janeiro) na ERS-207, em Crissiumal. De acordo com o…",
    "data": "2027-01-01T12:19:08.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "Mega-Sena da Virada sorteia hoje prêmio de R$ 1 bilhão",
-   "link": "https://rduirapuru.com.br/mega-sena-da-virada-sorteia-hoje-premio-de-r-1-bilhao/",
-   "resumo": "O sorteio da Mega-Sena da Virada será realizado nesta sexta-feira (1º), às 11h, no Espaço da Sorte, em São Paulo. A transmissão ao vivo poderá ser acompanhada…",
-   "data": "2027-01-01T12:07:23.000Z"
   },
   {
    "fonte": "radio-mundial",
@@ -405,13 +447,6 @@
    "titulo": "Chuvas provocam danos em estradas e pontes no interior de Santa Rosa",
    "link": "https://jornalnoroeste.com.br/noroestefm/noticia/regiao/chuvas-provocam-danos-em-estradas-e-pontes-no-interior-de-santa-rosa",
    "resumo": "Coordenadoria de Obras Rural intensificou os trabalhos de recuperação de estradas, desobstrução de vias e reconstrução de travessias em diferentes comunidades…",
-   "data": "2027-01-01T09:00:00.000Z"
-  },
-  {
-   "fonte": "noroeste-santa-rosa",
-   "titulo": "Estrada Osmar da Silveira, no bairro Cruzeiro, receberá pavimentação com pedras irregulares",
-   "link": "https://jornalnoroeste.com.br/noroestefm/noticia/obras/estrada-osmar-da-silveira-no-bairro-cruzeiro-recebera-pavimentacao-com-pedras-irregulares",
-   "resumo": "Obra terá investimento de aproximadamente R$ 209 mil e prazo de execução de 150 dias. Bairro encerra 2026 com 14 obras de pavimentação concluídas, que somam…",
    "data": "2027-01-01T09:00:00.000Z"
   },
   {
@@ -448,20 +483,6 @@
    "link": "https://mundial.fm.br/fgf-confirma-datas-e-horarios-das-primeiras-rodadas-do-gauchao-2027/",
    "resumo": "A Federação Gaúcha de Futebol divulgou a tabela detalhada das rodadas do Campeonato Gaúcho de 2027. A competição começa no dia 9 de janeiro e tem encerramento…",
    "data": "2027-01-01T07:26:34.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "27ª Delegacia de Polícia Regional de São Luiz Gonzaga apresenta balanço das atividades operacionais do ano de 2026",
-   "link": "https://radioprogresso.com.br/27a-delegacia-de-policia-regional-de-sao-luiz-gonzaga-apresenta-balanco-das-atividades-operacionais-do-ano-de-2026/",
-   "resumo": "A 27ª Delegacia de Polícia Regional do Interior (DPRI), com sede em São Luiz Gonzaga, realizou uma análise das ações desempenhadas e dos resultados alcançados…",
-   "data": "2026-12-31T22:01:46.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Colisão entre automóvel e motocicleta é registrada nesta tarde, em Ijuí",
-   "link": "https://radioprogresso.com.br/colisao-entre-automovel-e-motocicleta-e-registrada-nesta-tarde-em-ijui/",
-   "resumo": "Um acidente de trânsito envolvendo uma motocicleta e um automóvel foi registrado por volta das 15h15 desta quinta-feira (31/12), na Avenida David José Martins…",
-   "data": "2026-12-31T21:23:44.000Z"
   },
   {
    "fonte": "alto-uruguai",
@@ -569,20 +590,6 @@
    "data": "2026-12-31T10:17:41.000Z"
   },
   {
-   "fonte": "alto-uruguai",
-   "titulo": "Nova MP não vale para Mega da Virada e prêmio continua em R$ 1 bilhão",
-   "link": "https://radioaltouruguai.com.br/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
-   "resumo": "A Advocacia-Geral da União (AGU) e a Caixa esclareceram nesta quarta-feira que a Medida Provisória (MP) 1.407 de 2026 não vai impactar no valor do prêmio da…",
-   "data": "2026-12-31T09:47:09.000Z"
-  },
-  {
-   "fonte": "alto-uruguai",
-   "titulo": "Sicredi renova parceria com a Prefeitura de São Martinho/RS para gestão da folha de pagamento por mais cinco anos",
-   "link": "https://radioaltouruguai.com.br/sicredi-renova-parceria-com-a-prefeitura-de-sao-martinho-rs-para-gestao-da-folha-de-pagamento-por-mais-cinco-anos/",
-   "resumo": "A Sicredi Raízes RS/SC/MG renovou por mais cinco anos a parceria com a Prefeitura de São Martinho/RS para a administração da folha de pagamento dos servidores…",
-   "data": "2026-12-31T09:38:44.000Z"
-  },
-  {
    "fonte": "sao-luiz",
    "titulo": "Tempo deve firmar na região das Missões durante a virada do ano",
    "link": "https://radiosaoluiz.com/2026/12/31/tempo-deve-firmar-na-regiao-das-missoes-durante-a-virada-do-ano/",
@@ -616,13 +623,6 @@
    "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5733;corpo-de-homem-e-encontrado-as-margens-do-rio-pomba-em-santo-antonio-de-padua.html",
    "resumo": "Vítima ainda não foi identificada; Polícia Civil investiga as circunstâncias da morte- O corpo de um homem foi encontrado nesta quarta-feira (30) às margens do…",
    "data": "2026-12-30T21:16:00.000Z"
-  },
-  {
-   "fonte": "alto-uruguai",
-   "titulo": "Temporal causa danos em diferentes pontos do município de Miraguaí",
-   "link": "https://radioaltouruguai.com.br/temporal-causa-danos-em-diferentes-pontos-do-municipio-de-miraguai/",
-   "resumo": "A Defesa Civil Estadual confirmou a ocorrência de vendaval no município de Miraguaí, na tarde desta quarta-feira (30). As ocorrências aconteceram por volta de…",
-   "data": "2026-12-30T20:19:35.000Z"
   },
   {
    "fonte": "itaperuna-96",
