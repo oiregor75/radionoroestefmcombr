@@ -1,6 +1,55 @@
 {
- "atualizado": "2027-01-01T20:49:25.583Z",
+ "atualizado": "2027-01-02T01:57:00.894Z",
  "noticias": [
+  {
+   "fonte": "uirapuru",
+   "titulo": "DUPLO HOMICÍDIO: DOIS HOMENS SÃO MORTOS A TIROS NA OCUPAÇÃO EM FRENTE AO PARQUE PRINCESA, EM PASSO FUNDO",
+   "link": "https://rduirapuru.com.br/duplo-homicidio-dois-homens-sao-mortos-a-tiros-na-ocupacao-em-frente-ao-parque-princesa-em-passo-fundo/",
+   "resumo": "Um duplo homicídio foi registrado na noite desta sexta-feira, 1º de janeiro de 2027, na ocupação localizada em frente ao Parque Princesa, em Passo Fundo. Dois…",
+   "data": "2027-01-02T00:24:37.000Z"
+  },
+  {
+   "fonte": "itaperuna-96",
+   "titulo": "Aposta de Itaocara acerta a quina da Mega da Virada e ganha mais de R$ 20 mil",
+   "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5737;aposta-de-itaocara-acerta-a-quina-da-mega-da-virada-e-ganha-mais-de-r-20-mil.html",
+   "resumo": "Campos dos Goytacazes e São João da Barra também tiveram apostas premiadas no concurso especial- Uma aposta registrada em Itaocara, no Noroeste Fluminense…",
+   "data": "2027-01-01T22:58:00.000Z"
+  },
+  {
+   "fonte": "itaperuna-96",
+   "titulo": "Polícia Civil destaca redução de homicídios em balanço de 2026 em Itaperuna",
+   "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5736;policia-civil-destaca-reducao-de-homicidios-em-balanco-de-2026-em-itaperuna.html",
+   "resumo": "Delegacia também aponta avanços nas investigações de estelionato e violência doméstica- A 143ª Delegacia de Polícia de Itaperuna encerrou 2026 destacando…",
+   "data": "2027-01-01T22:39:00.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Colisão entre dois automóveis deixa duas pessoas feridas em Três Passos",
+   "link": "https://radioprogresso.com.br/colisao-entre-dois-automoveis-deixa-duas-pessoas-feridas-em-tres-passos/",
+   "resumo": "Uma colisão entre dois veículos deixou duas pessoas feridas na madrugada desta sexta-feira, (1º), em Três Passos. O fato aconteceu por volta das 3h30, na…",
+   "data": "2027-01-01T22:07:16.000Z"
+  },
+  {
+   "fonte": "uirapuru",
+   "titulo": "Vítima de homicídio no bairro Zachia será sepultada neste sábado em Passo Fundo",
+   "link": "https://rduirapuru.com.br/vitima-de-homicidio-no-bairro-zachia-sera-sepultada-neste-sabado-em-passo-fundo/",
+   "resumo": "Será sepultado neste sábado (2), às 15h, no Cemitério Jardim da Colina, em Passo Fundo, o corpo de Rafael da Silva Pereira, vítima do primeiro homicídio…",
+   "data": "2027-01-01T22:04:51.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Colisão entre carro e carreta deixa uma pessoa morta em Passo Fundo",
+   "link": "https://radioprogresso.com.br/colisao-entre-carro-e-carreta-deixa-uma-pessoa-morta-em-passo-fundo/",
+   "resumo": "Um acidente de trânsito vitimou um homem de 31 anos de idade na manhã desta sexta-feira (1º), no km 298 da BR-285, em Passo Fundo. Conforme os levantamentos…",
+   "data": "2027-01-01T22:03:31.000Z"
+  },
+  {
+   "fonte": "radio-progresso",
+   "titulo": "Capotamento de veículo é registrado em Condor",
+   "link": "https://radioprogresso.com.br/capotamento-de-veiculo-e-registrado-em-condor-2/",
+   "resumo": "Um capotamento de automóvel foi registrado na tarde desta sexta-feira (1º), na BR 158, proximidades do trevo de acesso à cidade de Condor. De acordo com as…",
+   "data": "2027-01-01T21:48:18.000Z"
+  },
   {
    "fonte": "noroeste-santa-rosa",
    "titulo": "Polícia Penal investe R$ 11,1 milhões em equipamentos de segurança para presídios do RS",
@@ -310,13 +359,6 @@
    "data": "2027-01-01T07:00:00.000Z"
   },
   {
-   "fonte": "uirapuru",
-   "titulo": "Natal Ecológico do Boqueirão Legal terá programação de encerramento neste fim de semana",
-   "link": "https://rduirapuru.com.br/natal-ecologico-do-boqueirao-legal-tera-programacao-de-encerramento-neste-fim-de-semana/",
-   "resumo": "Evento terá atrações musicais na sexta, sábado e domingo; mais de 50 mil pessoas já passaram pelas praças nesta edição O Natal Ecológico do Boqueirão Legal…",
-   "data": "2027-01-01T07:00:00.000Z"
-  },
-  {
    "fonte": "radio-progresso",
    "titulo": "27ª Delegacia de Polícia Regional de São Luiz Gonzaga apresenta balanço das atividades operacionais do ano de 2026",
    "link": "https://radioprogresso.com.br/27a-delegacia-de-policia-regional-de-sao-luiz-gonzaga-apresenta-balanco-das-atividades-operacionais-do-ano-de-2026/",
@@ -357,13 +399,6 @@
    "link": "https://radioprogresso.com.br/secretaria-de-desenvolvimento-rural-de-ijui-atua-para-resolver-problemas-causados-pelas-chuvas/",
    "resumo": "Com as constantes chuvas, a secretaria de Desenvolvimento Rural de Ijuí registra dois atolares em estradas rurais. Um deles é na comunidade de Esquina…",
    "data": "2026-12-31T19:25:45.000Z"
-  },
-  {
-   "fonte": "uirapuru",
-   "titulo": "FGF divulga a tabela de jogos da Série A 2026; EC Passo Fundo estreia em casa num domingo",
-   "link": "https://rduirapuru.com.br/fgf-divulga-a-tabela-de-jogos-da-serie-a-2026-ec-passo-fundo-estreia-em-casa-num-domingo/",
-   "resumo": "Restando pouco mais de uma semana para início da Série A, a Federação Gaúcha de Futebol (FGF) divulgou a tabela detalhada dos jogos válidos pela fase…",
-   "data": "2026-12-31T19:23:18.000Z"
   },
   {
    "fonte": "noroeste-santa-rosa",
@@ -408,13 +443,6 @@
    "data": "2026-12-31T17:46:53.000Z"
   },
   {
-   "fonte": "radio-progresso",
-   "titulo": "Recolhimento de lixo ocorre nessa quinta-feira, 31, em Ijuí e saúde tem plantão",
-   "link": "https://radioprogresso.com.br/recolhimento-de-lixo-ocorre-nessa-quinta-feira-31-em-ijui-e-saude-tem-plantao/",
-   "resumo": "Quem precisa de atendimentos de saúde pelo SUS, neste feriado de ano novo, em Ijuí, tem que se dirigir à UPA 24 horas, HCI ou plantão do Hospital Bom Pastor…",
-   "data": "2026-12-31T16:29:08.000Z"
-  },
-  {
    "fonte": "radio-mundial",
    "titulo": "Prefeitura de Ijuí convoca 142 candidatos titulares selecionados para o início do Trabalho Social – Fase Pré-Ocupação, referente ao empreendimento Residencial Luiz Fogliatto",
    "link": "https://mundial.fm.br/prefeitura-de-ijui-convoca-142-candidatos-titulares-selecionados-para-o-inicio-do-trabalho-social-fase-pre-ocupacao-referente-ao-empreendimento-residencial-luiz-fogliatto/",
@@ -441,20 +469,6 @@
    "link": "https://mundial.fm.br/ensino-superior-apresenta-recorde-de-alunos-em-2026/",
    "resumo": "O ano de 2026 se encerra registrando o marco histórico de 10,6 milhões de estudantes no Ensino Superior brasileiro. Em 2005, eram 4,6 milhões de matriculados…",
    "data": "2026-12-31T16:00:14.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Comércio de Ijuí e transporte coletivo urbano têm horários alterados neste feriado de ano novo",
-   "link": "https://radioprogresso.com.br/comercio-de-ijui-e-transporte-coletivo-urbano-tem-horarios-alterados-neste-feriado-de-ano-novo/",
-   "resumo": "Em termos de comércio ijuiense, pelo estipulado através do Sindilojas, nesta quinta-feira, 31, as empresas atuaram até o meio-dia. Porém, como na Colmeia do…",
-   "data": "2026-12-31T15:30:12.000Z"
-  },
-  {
-   "fonte": "radio-progresso",
-   "titulo": "Presidente da Câmara de Ajuricaba destaca economia do Legislativo e demandas do município em entrevista à Rádio Progresso",
-   "link": "https://radioprogresso.com.br/presidente-da-camara-de-ajuricaba-destaca-economia-do-legislativo-e-demandas-do-municipio-em-entrevista-a-radio-progresso/",
-   "resumo": "O presidente da Câmara de Vereadores de Ajuricaba, Milton Pedro Stephanini, conhecido como Milton Stephanini (Batata), fez uma avaliação das atividades do…",
-   "data": "2026-12-31T14:14:46.000Z"
   },
   {
    "fonte": "sao-luiz",
@@ -1015,20 +1029,6 @@
    "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5721;onda-de-calor-em-itaperuna-pode-se-prolongar-ate-o-ano-novo.html",
    "resumo": "INMET mantém alerta vermelho até as 18 horas de segunda-feira (28), mas meteorologista aponta possibilidade de prorrogação- O calor intenso que atinge…",
    "data": "2026-12-25T23:03:00.000Z"
-  },
-  {
-   "fonte": "itaperuna-96",
-   "titulo": "Moradores de vários bairros de Itaperuna relatam falta de água durante o Natal",
-   "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5720;moradores-de-varios-bairros-de-itaperuna-relatam-falta-de-agua-durante-o-natal.html",
-   "resumo": "Problema atinge diferentes pontos da cidade em meio à onda de calor; moradores do Aeroporto relatam interrupção de até três meses- Moradores de diferentes…",
-   "data": "2026-12-25T22:53:00.000Z"
-  },
-  {
-   "fonte": "itaperuna-96",
-   "titulo": "Presídios de Itaperuna e Campos têm 181 internos beneficiados pela saída temporária de Natal",
-   "link": "https://radioitaperuna96fm.com.br/noticias/noticia/id:5719;presidios-de-itaperuna-e-campos-tem-181-internos-beneficiados-pela-saida-temporaria-de-natal.html",
-   "resumo": "Detentos deixaram quatro unidades prisionais na quarta-feira (23) e devem retornar até terça-feira (29); em todo o estado, 1.643 receberam o benefício- Um…",
-   "data": "2026-12-25T22:35:00.000Z"
   },
   {
    "fonte": "grupo-reporter",
